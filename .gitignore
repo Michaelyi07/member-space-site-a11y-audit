@@ -1,2 +1,4 @@
 node_modules/
 *.log.tmp
+evidence/submit_*.py
+precheck_result_*.json
