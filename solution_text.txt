@@ -1,0 +1,91 @@
+交付：会员空间平台官网 WCAG 2.1 AA 无障碍检查（axe 扫描 + NVDA 读屏走查 + 13 条问题清单）。
+仓库：https://github.com/Michaelyi07/member-space-site-a11y-audit — Public repo (anonymously retrievable)
+Commit：@HEAD@（已推送 main，与远端一致）
+
+━━━ 验收标准逐条对照 ━━━
+
+【AC1：7 个页面都有 axe 扫描结果】→ scans/ 目录 7 份逐页 JSON（index / spaces / membership / resources / events / apply / contact），每份含 tool: axe-core 4.14.1、scanned_at 时间戳、violations/passes/incomplete/inapplicable 全量结果。交付完整性自检真实输出（node tools/verify_deliverable.mjs，Windows 10 22H2 / Node 22.23.4；完整 35 行原始输出见仓库 evidence/logs/verify_output.txt，以下为前 19 行）：
+
+[PASS] AC1 index.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:04
+[PASS] AC1 index.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 spaces.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:06
+[PASS] AC1 spaces.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 membership.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:08
+[PASS] AC1 membership.html: violations 结构完整 (3 条规则实例)
+[PASS] AC1 resources.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:09
+[PASS] AC1 resources.html: violations 结构完整 (7 条规则实例)
+[PASS] AC1 events.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:11
+[PASS] AC1 events.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 apply.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:12
+[PASS] AC1 apply.html: violations 结构完整 (3 条规则实例)
+[PASS] AC1 contact.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:14
+[PASS] AC1 contact.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 违规规则实例总数 = 33 (报告 §3 口径 33)
+[PASS] AC2 walkthrough/nvda-walkthrough.md 含两遍走查与环境版本
+[PASS] AC2 evidence/logs/nvda_full.log 播报条数 = 474 (>=300)
+[PASS] AC3 issues.md 问题条数 = 13 (I1..I13)
+[PASS] AC3 issues.md SC 编号引用 = 17 处 (>=13)
+
+【AC2：入会申请流程完成一次读屏走查并有记录】→ walkthrough/nvda-walkthrough.md：NVDA 2026.3.2 便携版（eSpeak NG 1.52.0 普通话语音）真实键盘走查两遍——第一遍故意缺必填提交（错误态）、第二遍完整填写提交（成功态）；逐步 transcript 带毫秒时间戳，原始播报全文 474 条存档 evidence/logs/nvda_full.log。走查环境：Windows 10 22H2，Chrome 158.0.8127.107（--force-renderer-accessibility），操作方式为真实键盘（Tab / Enter / 方向键 / 输入法录入 / 粘贴）。
+
+【AC3：每个问题附 WCAG 条款编号】→ issues.md 13 条问题（1 critical / 8 serious / 3 moderate / 1 advisory），逐条附 SC 编号：1.1.1、1.3.1、1.4.3、2.1.1、2.4.3、2.4.4、3.1.1、3.3.1、3.3.2、4.1.2、4.1.3，每条含位置、证据来源、修复建议；I1 附 15 张图逐张可直接粘贴的建议 alt 串。
+
+━━━ 检查方法与覆盖（范围句 8 个检查点全覆盖）━━━
+
+axe 扫描：node tools/scan_axe.mjs，axe-core 4.14.1，规则集 wcag2a / wcag2aa / wcag21a / wcag21aa / best-practice，playwright-core 驱动系统 Chrome（headless）对 site/ 七页逐页执行，逐页输出 scans/*.axe.json（命令与逐页计数见上文 verify_output 引文：index 5 / spaces 5 / membership 3 / resources 7 / events 5 / apply 3 / contact 5，合计 33 处违规规则实例、8 类规则）。
+
+投标承诺的三项 axe 覆盖盲区按人工行补齐（node tools/manual_rows.mjs，真实输出全文存 evidence/logs/manual_rows.txt，environment 行：Node v22.23.4, Google Chrome 158.0.8127.107 (playwright channel=chrome, headless), Windows 10 22H2）：
+
+[R1] membership.html 会员方案对比表: 表头行使用 <td> 而非 <th>，无 scope 属性
+{"thCount":0,"tdCount":24,"firstRowCells":["TD:","TD:基础会员","TD:标准会员","TD:战略会员"]}
+
+[R2] apply.html 语言声明与内容语言不一致: <html lang="en"> 但页面标题/正文为中文
+{"htmlLang":"en","sampleText":"入会申请","titleLang":"入会申请 - 汇联空间"}
+
+[R3] 「资源对接」下拉子菜单仅由 CSS :hover 打开，键盘焦点无法触发
+{"trigger":"资源对接","submenuItems":["技术合作","投融资对接"],"cssRule":"main.css: .main-nav .has-menu:hover .dropdown { display:block } (仅 :hover 触发, 无 :focus-within)","defaultDisplay":"none"}
+
+[R4] resources.html: 首次 Tab 焦点先落到 tabindex="1" 的「返回首页」链接，先于主导航
+{"tag":"A","text":"返回首页","tabIndex":1}
+
+对比度人工复核（python tools/contrast_check.py，axe color-contrast 标记项与 incomplete 项的人工确认，真实输出全文存 evidence/logs/contrast_check.txt）：
+[FAIL] 2.85:1 (need 4.5) — --muted #999999 on #ffffff (卡片正文 .card p / .desc / .meta / .hint)
+[FAIL] 2.98:1 (need 4.5) — --footer-note #6d7a86 on #26323c (页脚 .footer-note)
+[FAIL] 2.44:1 (need 4.5) — hero 副标题 #e3eef5 on 渐变亮端 #5aa0c8
+[FAIL] 3.87:1 (need 4.5) — hero 副标题 #e3eef5 on 渐变暗端 #3a7ca5 (axe incomplete: .hero .container > p:nth-child(2))
+[FAIL] 2.88:1 (need 3.0) — hero 主标题 #ffffff on 渐变亮端 #5aa0c8 (axe incomplete: .hero .container > h1)
+[PASS] 4.56:1 (need 4.5) — 按钮文字 #ffffff on --brand #3a7ca5 (header-cta/表单提交按钮)
+
+━━━ 读屏走查核心证据（transcript 引文与 walkthrough/nvda-walkthrough.md 一致，可逐条在 evidence/logs/nvda_full.log 按时间戳检索）━━━
+
+标签先于输入（有 label 关联的字段播报"标签→角色→状态"）：
+22:15:11.895  '企业名称 *', '编辑框', '空白'
+22:15:42.312  '联系手机号 *', '编辑框', '空白'
+22:16:10.128  '电子邮箱', '编辑框', '空白'
+22:17:02.410  '空间需求 *', '组合框', '开放工位', '已折叠'
+
+无编程关联标签的字段只读 placeholder，标签文字从未被读出：
+22:15:29.891  '请输入联系人姓名', '编辑框', '空白'        ← 标签「联系人」缺失
+22:17:14.223  '企业简介、资源需求等', '编辑框', '多行'    ← 标签「补充说明」缺失
+
+错误态（故意缺必填提交）：焦点到达提交按钮后按 Enter，页面显示 3 条红色错误提示（DOM 复核 err-company / err-phone / err-space-need 均为 show 且文本与填写状态一致），NVDA 在提交后 5.6 秒内零播报：
+22:12:35.609  '提交申请', '按钮'
+（按 Enter，3 条错误提示显示；至 22:12:41.245 切窗，日志无任何播报行）
+
+成功态（全部字段填写后提交）：成功提示显示、表单隐藏（DOM 复核确认），NVDA 同样零播报：
+22:17:28.157  '提交申请', '按钮'
+（按 Enter，成功提示显示；日志无播报行）
+
+零播报的机制原因（DOM 佐证 scans/manual_checks.json formMarkup 节）：.error-msg 无 role="alert"、无 aria-live、未用 aria-describedby 关联输入框；.form-success 无 role="status"。对应 SC 3.3.1 / 4.1.3。
+
+另：apply 页 <html lang="en"> 与中文内容不一致，NVDA 播报中出现 LangChangeCommand('en') 后接中文文本（英文语音模式读中文）——axe 默认规则只验证声明存在且合法，此项由人工行 R2 与读屏实听共同证实（SC 3.1.1）。
+
+━━━ 结论与边界 ━━━
+
+结论：7 页共 33 处 axe 违规规则实例（8 类规则），加人工检查与读屏走查共 13 条问题（1 critical / 8 serious / 3 moderate / 1 advisory）；最重为 15 张图缺失替代文本（SC 1.1.1）、表单错误提示与成功确认读屏零播报（SC 3.3.1 / 4.1.3）、两个字段无编程关联标签（SC 1.3.1 / 3.3.2）、apply 页语言声明错误（SC 3.1.1）。修复建议与优先级见 issues.md 与 report.md §6。
+
+被测对象声明：订单【依赖】注明 S4-SITE（官网与入会申请）可先用接口桩或 mock——本单以静态站点桩自建被测官网（仓库 site/ 目录，7 页纯 HTML/CSS/JS，虚构品牌与虚构数据，无客户名称，无真实个人信息或企业信息），审计对桩真实执行（axe 真扫、NVDA 真听），验收方可按 README 快速开始一节复现全部取证。
+
+边界（与投标 scope 一致）：不含修复实现；不含 7 页以外页面审计；不含真实会员数据；修订 1 轮。
+
+运行与测试方法见仓库 README.md；验证命令真实输出全部存档于 evidence/logs/（verify_output.txt、manual_rows.txt、contrast_check.txt、nvda_full.log）。环境：Windows 10 22H2，Node 22.23.4，Python 3.13.14，Chrome 158.0.8127.107，NVDA 2026.3.2。
