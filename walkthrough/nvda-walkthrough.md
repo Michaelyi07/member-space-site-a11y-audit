@@ -13,7 +13,7 @@
 | 语音合成 | eSpeak NG 1.52.0，普通话语音（cmn）；oneCore 初始化失败后自动回退（nvda_full.log 21:59:18.948 有记录） |
 | 操作系统 | Windows 10 22H2（10.0.19045.6466）AMD64 |
 | 浏览器 | Google Chrome 158.0.8127.107（启动参数含 `--force-renderer-accessibility`） |
-| 被测页面 | http://127.0.0.1:8765/apply.html（本地静态服务器） |
+| 被测页面 | tools/serve.mjs 本地静态服务（默认端口 8765，仅本机回环）下的 apply.html |
 | 播报采集 | NVDA 高级设置 debug log（speech 类别），日志级别 DEBUG；播报原文逐条带毫秒时间戳 |
 | 操作方式 | 真实键盘输入（Tab / Shift+Tab / Enter / 方向键 / 输入法录入 / 粘贴），人工操作 |
 
@@ -90,6 +90,6 @@
 # 1) 起静态服务器（仓库根目录）
 node tools/serve.mjs   # 或任意静态服务器指向 site/，端口 8765
 # 2) 安装 NVDA 2026.3.2，启用 高级设置 → 调试日志 → speech，日志级别 DEBUG
-# 3) Chrome --force-renderer-accessibility 打开 http://127.0.0.1:8765/apply.html
+# 3) Chrome --force-renderer-accessibility 打开 serve.mjs 输出的本地地址（默认端口 8765）的 apply.html
 # 4) 按第 2 节两遍流程操作；对照 evidence/logs/nvda_full.log 的播报行
 ```
