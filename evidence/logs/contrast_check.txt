@@ -1,0 +1,12 @@
+=== WCAG 2.1 AA contrast re-check (manual confirmation of axe color-contrast & incomplete items) ===
+environment: Python 3.13.14, Windows 10 22H2
+threshold: normal text >= 4.5:1, large text (>=24px or >=18.66px bold) >= 3:1
+
+[FAIL] 2.85:1 (need 4.5) — --muted #999999 on #ffffff (卡片正文 .card p / .desc / .meta / .hint)
+[FAIL] 2.98:1 (need 4.5) — --footer-note #6d7a86 on #26323c (页脚 .footer-note)
+[FAIL] 2.44:1 (need 4.5) — hero 副标题 #e3eef5 on 渐变亮端 #5aa0c8
+[FAIL] 3.87:1 (need 4.5) — hero 副标题 #e3eef5 on 渐变暗端 #3a7ca5 (axe incomplete: .hero .container > p:nth-child(2))
+[FAIL] 2.88:1 (need 3.0) — hero 主标题 #ffffff on 渐变亮端 #5aa0c8 (axe incomplete: .hero .container > h1)
+[PASS] 4.56:1 (need 4.5) — 按钮文字 #ffffff on --brand #3a7ca5 (header-cta/表单提交按钮)
+[PASS] 4.56:1 (need 4.5) — 链接色 #3a7ca5 on #ffffff (正文链接)
+[PASS] 4.57:1 (need 4.5) — 错误提示 #dd3333 on #ffffff (.error-msg)

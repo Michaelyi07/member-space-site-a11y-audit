@@ -1,0 +1,68 @@
+:root{--brand:#3a7ca5;--brand-dark:#2c6183;--ink:#2b2b2b;--muted:#999;--line:#e5e5e5;--bg:#f7f8fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);background:#fff}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1080px;margin:0 auto;padding:0 16px}
+/* header */
+.site-header{border-bottom:1px solid var(--line);background:#fff}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:20px;font-weight:bold;color:var(--brand-dark)}
+.logo .icon{display:inline-block;width:28px;height:28px;background:var(--brand);border-radius:6px;margin-right:8px;vertical-align:middle}
+.main-nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.main-nav li{position:relative}
+.main-nav .has-menu:hover .dropdown{display:block}
+.dropdown{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:6px;min-width:160px;padding:8px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);z-index:9}
+.dropdown a{display:block;padding:8px 16px;color:var(--ink)}
+.header-cta{background:var(--brand);color:#fff;padding:8px 20px;border-radius:20px;font-size:14px}
+/* hero */
+.hero{background:linear-gradient(120deg,#3a7ca5,#5aa0c8);color:#fff;padding:72px 0;text-align:center}
+.hero h1{font-size:36px;margin:0 0 12px}
+.hero p{font-size:16px;color:#e3eef5;margin:0 0 24px}
+.hero .btn{display:inline-block;background:#fff;color:#2c6183;padding:12px 32px;border-radius:24px;font-weight:bold}
+/* sections */
+.section{padding:56px 0}
+.section.alt{background:var(--bg)}
+.section-title{text-align:center;font-size:28px;margin:0 0 32px}
+.cards{display:flex;gap:24px;flex-wrap:wrap}
+.card{flex:1 1 300px;border:1px solid var(--line);border-radius:8px;padding:24px;background:#fff}
+.card img{width:100%;border-radius:6px}
+.card h4{margin:16px 0 8px;font-size:18px}
+.card p{color:var(--muted);font-size:14px;line-height:1.6}
+.card .more{font-size:14px}
+/* stats */
+.stats{display:flex;gap:16px;text-align:center}
+.stat{flex:1;background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
+.stat .num{font-size:32px;font-weight:bold;color:var(--brand)}
+.stat .desc{color:var(--muted);font-size:13px;margin-top:4px}
+/* table */
+.plans{width:100%;border-collapse:collapse;margin-top:8px}
+.plans td,.plans th{border:1px solid var(--line);padding:12px 16px;text-align:left;font-size:14px}
+.plans td{color:var(--muted)}
+/* list rows */
+.rows .row{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.rows .row img{width:120px;height:80px;object-fit:cover;border-radius:6px}
+.row .meta{color:var(--muted);font-size:13px}
+/* form */
+.form-wrap{max-width:640px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:32px}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:14px;margin-bottom:6px}
+.field .req{color:#d33}
+.field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid #ccc;border-radius:6px;font-size:14px}
+.field textarea{min-height:96px;resize:vertical}
+.form-actions{text-align:right}
+.form-actions button{background:var(--brand);color:#fff;border:0;padding:12px 36px;border-radius:6px;font-size:15px;cursor:pointer}
+.error-msg{display:none;color:#d33;font-size:13px;margin-top:6px}
+.error-msg.show{display:block}
+.form-success{display:none;border:1px solid #9ccc9c;background:#f2f8f2;color:#2f6d3a;padding:16px;border-radius:6px;margin-top:16px}
+.form-success.show{display:block}
+.hint{color:var(--muted);font-size:12px;margin-top:6px}
+/* footer */
+.site-footer{background:#26323c;color:#b9c2cb;padding:40px 0;margin-top:56px;font-size:13px}
+.site-footer a{color:#9fc3dd;margin-right:16px}
+.site-footer .social{margin-top:16px}
+.footer-note{margin-top:24px;color:#6d7a86}
+/* banner strip on subpages */
+.page-banner{background:var(--brand-dark);color:#fff;padding:40px 0}
+.page-banner h1{margin:0;font-size:26px}
+.skip-note{color:var(--muted);font-size:12px;margin-top:8px}

@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-04T14:35:20.588Z",
+  "browser": "Google Chrome (playwright channel=chrome, headless)",
+  "pages": {
+    "index.html": {
+      "langInfo": {
+        "htmlLang": "zh-CN",
+        "firstHeading": "连接产业资源，赋能会员企业",
+        "title": "汇联空间 - 商务会员空间与产业资源连接平台"
+      },
+      "tabFocusSequence": [
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "a[btn] \"立即申请入会\" ",
+        "a[more] \"了解更多\" ",
+        "a[more] \"了解更多\" ",
+        "a[more] \"了解更多\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" ",
+        "a[] \"入会申请\" ",
+        "a[] \"\" ",
+        "a[] \"\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": null
+    },
+    "spaces.html": {
+      "langInfo": {
+        "htmlLang": "zh-CN",
+        "firstHeading": "空间与场地",
+        "title": "空间与场地 - 汇联空间"
+      },
+      "tabFocusSequence": [
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" ",
+        "a[] \"入会申请\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": null
+    },
+    "membership.html": {
+      "langInfo": {
+        "htmlLang": "zh-CN",
+        "firstHeading": "会员权益",
+        "title": "会员权益 - 汇联空间"
+      },
+      "tabFocusSequence": [
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" ",
+        "a[] \"入会申请\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": null
+    },
+    "resources.html": {
+      "langInfo": {
+        "htmlLang": null,
+        "firstHeading": "资源对接",
+        "title": "资源对接 - 汇联空间"
+      },
+      "tabFocusSequence": [
+        "a[] \"返回首页\" tabIndex=1",
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "a[] \"查看详情\" ",
+        "a[] \"查看详情\" ",
+        "a[] \"查看详情\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" ",
+        "a[] \"入会申请\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": null
+    },
+    "events.html": {
+      "langInfo": {
+        "htmlLang": "zh-CN",
+        "firstHeading": "活动动态",
+        "title": "活动动态 - 汇联空间"
+      },
+      "tabFocusSequence": [
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "a[] \"点击这里\" ",
+        "a[] \"点击这里\" ",
+        "a[] \"点击这里\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" ",
+        "a[] \"入会申请\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": null
+    },
+    "apply.html": {
+      "langInfo": {
+        "htmlLang": "en",
+        "firstHeading": "入会申请",
+        "title": "入会申请 - 汇联空间"
+      },
+      "tabFocusSequence": [
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "input[] \"\" ",
+        "input[] \"请输入联系人姓名\" ",
+        "input[] \"\" ",
+        "input[] \"\" ",
+        "select[] \"\" ",
+        "input[] \"\" ",
+        "input[] \"\" ",
+        "input[] \"\" ",
+        "input[] \"\" ",
+        "textarea[] \"企业简介、资源需求等\" ",
+        "button[] \"\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": {
+        "errorBoxes": [
+          {
+            "id": "err-company",
+            "role": null,
+            "ariaLive": null,
+            "ariaDescribedbyTargets": []
+          },
+          {
+            "id": "err-phone",
+            "role": null,
+            "ariaLive": null,
+            "ariaDescribedbyTargets": []
+          },
+          {
+            "id": "err-space-need",
+            "role": null,
+            "ariaLive": null,
+            "ariaDescribedbyTargets": []
+          }
+        ],
+        "success": {
+          "role": null,
+          "ariaLive": null
+        },
+        "unlabelledInputs": [
+          {
+            "tag": "input",
+            "name": "contact",
+            "placeholder": "请输入联系人姓名",
+            "id": null
+          },
+          {
+            "tag": "textarea",
+            "name": "note",
+            "placeholder": "企业简介、资源需求等",
+            "id": null
+          }
+        ]
+      }
+    },
+    "contact.html": {
+      "langInfo": {
+        "htmlLang": "zh-CN",
+        "firstHeading": "联系我们",
+        "title": "联系我们 - 汇联空间"
+      },
+      "tabFocusSequence": [
+        "a[logo] \"汇联空间\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"会员权益\" ",
+        "a[] \"资源对接\" ",
+        "a[] \"活动动态\" ",
+        "a[header-cta] \"入会申请\" ",
+        "a[] \"\" ",
+        "a[] \"\" ",
+        "a[] \"首页\" ",
+        "a[] \"空间与场地\" ",
+        "a[] \"联系我们\" ",
+        "a[] \"入会申请\" "
+      ],
+      "dropdownCheck": {
+        "dropdownTrigger": "资源对接",
+        "items": [
+          {
+            "text": "技术合作",
+            "focusable": false
+          },
+          {
+            "text": "投融资对接",
+            "focusable": false
+          }
+        ],
+        "cssOpenRule": "none"
+      },
+      "formMarkup": null
+    }
+  }
+}

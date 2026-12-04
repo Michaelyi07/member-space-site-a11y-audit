@@ -1,0 +1,2273 @@
+DEBUG - __main__ (21:59:14.135) - MainThread (9592):
+Provided arguments: ['--log-level', '10', '--debug-log-speech']
+INFO - __main__ (21:59:14.135) - MainThread (9592):
+Starting NVDA version 2026.3.2 AMD64
+DEBUG - __main__ (21:59:14.135) - MainThread (9592):
+Debug level logging enabled
+DEBUG - easeOfAccess.isRegistered (21:59:14.156) - MainThread (9592):
+Unable to find AT registry key
+DEBUG - core.main (21:59:14.238) - MainThread (9592):
+Core starting
+DEBUG - config.getInstalledUserConfigPath (21:59:14.238) - MainThread (9592):
+Could not find nvda registry key, NVDA is not currently installed
+INFO - core.main (21:59:14.239) - MainThread (9592):
+Config dir: D:\tmp\nvda-portable\userConfig
+DEBUG - core.main (21:59:14.239) - MainThread (9592):
+loading config
+INFO - config.ConfigManager._loadConfig (21:59:14.246) - MainThread (9592):
+Loading config: D:\tmp\nvda-portable\userConfig\nvda.ini
+DEBUG - config.profileUpgrader.upgrade (21:59:14.249) - MainThread (9592):
+Current config schema version: 25, latest: 25
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.253) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.253) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.253) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.254) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.254) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: SayAllReadingUnitFlag, behaviorOfDefault: SENTENCE
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.254) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: SayAllReadingUnitFlag, behaviorOfDefault: SENTENCE
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.255) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: ReviewRoutingMovesSystemCaretFlag, behaviorOfDefault: NEVER
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.255) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: ReviewRoutingMovesSystemCaretFlag, behaviorOfDefault: NEVER
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.255) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BrailleTextWrapFlag, behaviorOfDefault: AT_WORD_BOUNDARIES
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.255) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BrailleTextWrapFlag, behaviorOfDefault: AT_WORD_BOUNDARIES
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.255) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.255) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: FontFormattingBrailleModeFlag, behaviorOfDefault: LIBLOUIS
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.256) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: FontFormattingBrailleModeFlag, behaviorOfDefault: LIBLOUIS
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.258) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.258) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.258) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.258) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.259) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.259) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.259) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: WordNavigationUnitFlag, behaviorOfDefault: AUTO
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.260) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: WordNavigationUnitFlag, behaviorOfDefault: AUTO
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.260) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: ParagraphNavigationFlag, behaviorOfDefault: APPLICATION
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.260) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: ParagraphNavigationFlag, behaviorOfDefault: APPLICATION
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.260) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.260) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.261) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: WindowsTerminalStrategyFlag, behaviorOfDefault: DIFFING
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.261) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: WindowsTerminalStrategyFlag, behaviorOfDefault: DIFFING
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.261) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:14.261) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - fileUtils.FaultTolerantFile (21:59:14.262) - MainThread (9592):
+D:\tmp\nvda-portable\userConfig\nvda.iniite_m2ow.tmp
+INFO - config.ConfigManager._loadConfig (21:59:14.781) - MainThread (9592):
+Config loaded (after upgrade, and in the state it will be used by NVDA):
+{'schemaVersion': '25', 'general': {'showWelcomeDialogAtStartup': 'True'}, 'screenCurtain': {}, 'addonStore': {}, 'development': {}, 'update': {'allowUsageStats': 'False', 'askedAllowUsageStats': 'True'}, 'math': {'speech': {'en': {'speechStyle': 'ClearSpeak'}}, 'speech.speechOverrides': {}, 'speech.ClearSpeak': {}, 'navigation': {}, 'braille': {}, 'braille.nemeth': {}, 'braille.UEB': {}, 'braille.vietnam': {}, 'braille.LaTeX': {}, 'other': {}}, 'remote': {'connections': {}, 'controlServer': {}, 'seenMOTDs': {}, 'trustedCertificates': {}, 'ui': {}}, 'speech': {'espeak': {'voice': 'cmn', 'variant': 'max', 'rate': '30', 'pitch': '40', 'inflection': '75', 'volume': '100'}}, 'braille': {'noBraille': {}}, 'vision': {'NVDAHighlighter': {'highlightFocus': 'False', 'highlightNavigator': 'False', 'highlightBrowseMode': 'False'}}}
+DEBUG - core.main (21:59:14.783) - MainThread (9592):
+setting language to Windows
+DEBUG - languageHandler.setLocale (21:59:14.794) - MainThread (9592):
+Win32 locale string from locale code is Chinese (Simplified)_China.936
+DEBUG - languageHandler._setPythonLocale (21:59:14.812) - MainThread (9592):
+set python locale to Chinese (Simplified)_China.936
+WARNING - logging._showwarning (21:59:16.872) - MainThread (9592):
+hwIo\ble\_io.pyc:21: DeprecationWarning: importing WinRTClientArgs from bleak.backends.winrt.client is deprecated, use bleak.args.winrt instead
+
+DEBUG - config.isInstalledCopy (21:59:17.825) - MainThread (9592):
+Unable to find isInstalledCopy registry key RegistryKey.INSTALLED_COPY- this is not an installed copy.
+DEBUG - core.main (21:59:18.089) - MainThread (9592):
+Initializing NVDAHelper
+DEBUG - NVDAHelper._RemoteLoader.__init__ (21:59:18.105) - MainThread (9592):
+Starting D:\tmp\nvda-portable\lib\2026.3.2\x86\nvdaHelperRemoteLoader.exe
+DEBUG - core.main (21:59:18.110) - MainThread (9592):
+initializing nvwave
+INFO - core.main (21:59:18.221) - MainThread (9592):
+Windows version: Windows 10 22H2 (10.0.19045.6466) workstation AMD64
+INFO - core.main (21:59:18.221) - MainThread (9592):
+Using Python version 3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+INFO - core.main (21:59:18.221) - MainThread (9592):
+Using comtypes version 1.4.16
+INFO - core.main (21:59:18.225) - MainThread (9592):
+Using configobj version 5.1.0 with validate version 1.0.1
+DEBUG - core.main (21:59:18.225) - MainThread (9592):
+Initializing add-ons system
+DEBUG - addonStore.dataManager.initialize (21:59:18.243) - MainThread (9592):
+initializing addonStore data manager
+DEBUG - addonStore.dataManager._DataManager._getCacheHash (21:59:18.452) - initialiseAvailableAddons (8484):
+Fetching add-on data from https://addonStore.nvaccess.org/cacheHash.json
+DEBUG - addonHandler.AddonsState.load (21:59:18.453) - MainThread (9592):
+BACK_COMPAT_TO API version for manual compatibility overrides has changed. NVDA API has been upgraded: from 2023.1.0 to (2026, 1, 0)
+DEBUG - addonHandler._getAvailableAddonsFromPath (21:59:18.454) - MainThread (9592):
+Listing add-ons from D:\tmp\nvda-portable\userConfig\addons
+DEBUG - core.main (21:59:18.523) - MainThread (9592):
+Initializing appModule Handler
+DEBUG - core.main (21:59:18.523) - MainThread (9592):
+Initializing asyncio event loop
+INFO - _asyncioEventLoop.initialize (21:59:18.523) - MainThread (9592):
+Initializing asyncio event loop
+DEBUG - core.main (21:59:18.525) - MainThread (9592):
+initializing background i/o
+DEBUG - hwIo.ble.initialize (21:59:18.526) - MainThread (9592):
+Initializing BLE I/O
+DEBUG - core.main (21:59:18.526) - MainThread (9592):
+Initializing background braille display detection
+DEBUG - brailleDisplayDrivers.papenmeier (21:59:18.833) - MainThread (9592):
+Failed to import ftdi2.
+Traceback (most recent call last):
+  File "ctypes\__init__.pyc", line 472, in __getattr__
+  File "ctypes\__init__.pyc", line 361, in __init__
+  File "ctypes\__init__.pyc", line 379, in _load_library
+FileNotFoundError: Could not find module 'ftd2xx' (or one of its dependencies). Try using the full path with constructor syntax.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "brailleDisplayDrivers\papenmeier.pyc", line 20, in <module>
+  File "ftdi2\__init__.pyc", line 21, in <module>
+  File "ftdi2\ftd2xx.pyc", line 24, in <module>
+  File "ctypes\__init__.pyc", line 474, in __getattr__
+AttributeError: ftd2xx
+DEBUG - core.main (21:59:18.848) - MainThread (9592):
+Initializing tones
+DEBUG - core.main (21:59:18.868) - MainThread (9592):
+Initializing sound split
+DEBUG - core.main (21:59:18.885) - MainThread (9592):
+Speech Dictionary processing
+DEBUG - speechDictHandler.types.SpeechDict.load (21:59:18.885) - MainThread (9592):
+Loading speech dictionary 'D:\\tmp\\nvda-portable\\userConfig\\speechDicts\\default.dic'...
+DEBUG - speechDictHandler.types.SpeechDict.load (21:59:18.885) - MainThread (9592):
+file 'D:\\tmp\\nvda-portable\\userConfig\\speechDicts\\default.dic' not found.
+DEBUG - speechDictHandler.types.SpeechDict.load (21:59:18.885) - MainThread (9592):
+Loading speech dictionary 'D:\\tmp\\nvda-portable\\builtin.dic'...
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:18.887) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - speechDictHandler.types.SpeechDict.load (21:59:18.887) - MainThread (9592):
+3 loaded records.
+DEBUG - core.main (21:59:18.887) - MainThread (9592):
+Character processing
+DEBUG - core.main (21:59:18.887) - MainThread (9592):
+Initializing speech
+DEBUG - autoSettingsUtils.autoSettings.AutoSettings._registerConfigSaveAction (21:59:18.897) - MainThread (9592):
+registering pre_configSave action: <class 'synthDrivers.oneCore.OneCoreSynthDriver'>
+INFO - NVDAHelperLocal (21:59:18.904) - MainThread (9592):
+Thread 9592, build\x86_64\localWin10\oneCoreSpeech.cpp, ocSpeech_initialize, 215:
+ocSpeech_initialize
+
+INFO - NVDAHelperLocal (21:59:18.904) - MainThread (9592):
+Thread 9592, build\x86_64\localWin10\oneCoreSpeech.cpp, OcSpeechState::activate, 89:
+Activating
+
+ERROR - synthDriverHandler.setSynth (21:59:18.948) - MainThread (9592):
+setSynth failed for oneCore
+Traceback (most recent call last):
+  File "synthDriverHandler.pyc", line 537, in setSynth
+  File "synthDriverHandler.pyc", line 491, in getSynthInstance
+  File "synthDrivers\oneCore.pyc", line 248, in __init__
+OSError: [WinError -529697949] Windows Error 0xe06d7363
+INFO - synthDriverHandler.setSynth (21:59:18.949) - MainThread (9592):
+Searching for next synthDriver
+INFO - synthDriverHandler.findAndSetNextSynth (21:59:18.949) - MainThread (9592):
+Falling back to next synthDriver espeak
+DEBUG - config.isInstalledCopy (21:59:18.971) - MainThread (9592):
+Unable to find isInstalledCopy registry key RegistryKey.INSTALLED_COPY- this is not an installed copy.
+INFO - synthDrivers.espeak.SynthDriver.__init__ (21:59:19.014) - MainThread (9592):
+Using eSpeak NG version 1.52.0
+DEBUG - speechDictHandler.types.SpeechDict.load (21:59:19.179) - MainThread (9592):
+Loading speech dictionary 'D:\\tmp\\nvda-portable\\userConfig\\speechDicts\\voiceDicts.v1\\espeak\\espeak-Chinese (Mandarin, latin as English).dic'...
+DEBUG - speechDictHandler.types.SpeechDict.load (21:59:19.179) - MainThread (9592):
+file 'D:\\tmp\\nvda-portable\\userConfig\\speechDicts\\voiceDicts.v1\\espeak\\espeak-Chinese (Mandarin, latin as English).dic' not found.
+DEBUG - synthDriverHandler.SynthDriver.loadSettings (21:59:19.181) - MainThread (9592):
+Loaded settings for SynthDriver espeak
+INFO - synthDriverHandler.setSynth (21:59:19.181) - MainThread (9592):
+Loaded synthDriver espeak
+DEBUG - speech.sayAll.initialize (21:59:19.181) - MainThread (9592):
+Initializing sayAllHandler
+DEBUG - core.main (21:59:19.187) - MainThread (9592):
+Initializing math presentation
+INFO - mathPres.MathCAT.MathCAT.MathCAT.__init__ (21:59:19.206) - MainThread (9592):
+MathCAT 0.7.2 installed. Using rules dir: D:\tmp\nvda-portable\include\nvda-mathcat\assets\Rules
+DEBUGWARNING - core.main (21:59:19.221) - MainThread (9592):
+Slow starting core (5.16 sec)
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:19.221) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+IO - speech.speech.speak (21:59:19.222) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '正在加载 NVDA，请稍后……']
+DEBUGWARNING - characterProcessing._getSpeechSymbolsForLocale (21:59:19.229) - MainThread (9592):
+Error loading 'cldr' symbols for locale 'cmn'
+Traceback (most recent call last):
+  File "characterProcessing.pyc", line 419, in _getSpeechSymbolsForLocale
+  File "characterProcessing.pyc", line 817, in getSymbols
+  File "characterProcessing.pyc", line 66, in fetchLocaleData
+  File "characterProcessing.pyc", line 825, in _initSymbols
+FileNotFoundError: No 'cldr' data for locale 'cmn'
+DEBUGWARNING - characterProcessing._getSpeechSymbolsForLocale (21:59:19.236) - MainThread (9592):
+Error loading 'builtin' symbols for locale 'cmn'
+Traceback (most recent call last):
+  File "characterProcessing.pyc", line 419, in _getSpeechSymbolsForLocale
+  File "characterProcessing.pyc", line 817, in getSymbols
+  File "characterProcessing.pyc", line 66, in fetchLocaleData
+  File "characterProcessing.pyc", line 825, in _initSymbols
+FileNotFoundError: No 'builtin' data for locale 'cmn'
+DEBUG - characterProcessing.SymbolDictionaryDefinition._initSymbols (21:59:19.237) - MainThread (9592):
+No 'user' data for locale 'cmn'
+DEBUG - characterProcessing.SymbolDictionaryDefinition._initSymbols (21:59:19.265) - MainThread (9592):
+No 'user' data for locale 'en'
+INFO - core._setUpWxApp (21:59:19.310) - MainThread (9592):
+Using wx version 4.2.4 msw (phoenix) wxWidgets 3.2.8
+DEBUG - core.main (21:59:19.314) - MainThread (9592):
+Initializing brailleTables
+DEBUG - core.main (21:59:19.314) - MainThread (9592):
+Initializing braille input
+INFO - braille.input.initialize (21:59:19.314) - MainThread (9592):
+Braille input initialized
+DEBUG - core.main (21:59:19.314) - MainThread (9592):
+Initializing braille
+INFO - braille.initialize (21:59:19.314) - MainThread (9592):
+Using liblouis version 3.39.0
+INFO - braille.initialize (21:59:19.314) - MainThread (9592):
+Using pySerial version 3.5
+DEBUG - autoSettingsUtils.autoSettings.AutoSettings._registerConfigSaveAction (21:59:19.315) - MainThread (9592):
+registering pre_configSave action: <class 'brailleDisplayDrivers.noBraille.BrailleDisplayDriver'>
+DEBUG - autoSettingsUtils.autoSettings.AutoSettings._loadSpecificSettings (21:59:19.319) - MainThread (9592):
+loading braille noBraille
+INFO - braille.brailleHandler.BrailleHandler._setDisplay (21:59:19.319) - MainThread (9592):
+Loaded braille display driver 'noBraille', current display has 0 cells.
+DEBUG - core.main (21:59:19.320) - MainThread (9592):
+Initializing Screen Curtain
+DEBUG - core.main (21:59:19.320) - MainThread (9592):
+Initializing vision
+DEBUG - core.main (21:59:19.321) - MainThread (9592):
+Initializing displayModel
+DEBUG - core.main (21:59:19.321) - MainThread (9592):
+Initializing GUI
+DEBUGWARNING - hwPortUtils.listUsbDevices (21:59:19.321) - ThreadPoolExecutor-0_0 (8216):
+Couldn't get DEVPKEY_Device_BusReportedDeviceDesc for {'hardwareID': 'USB\\VID_8087&PID_0A2A&REV_0001', 'usbID': 'VID_8087&PID_0A2A', 'devicePath': '\\\\?\\usb#vid_8087&pid_0a2a#5&8e385a7&0&8#{a5dcbf10-6530-11d2-901f-00c04fb951ed}'}: [WinError 1168] 找不到元素。
+DEBUG - config.isInstalledCopy (21:59:19.367) - MainThread (9592):
+Unable to find isInstalledCopy registry key RegistryKey.INSTALLED_COPY- this is not an installed copy.
+DEBUG - windowUtils._rawWindowProc (21:59:19.427) - MainThread (9592):
+CustomWindow rawWindowProc called for unknown window 787876
+DEBUG - windowUtils._rawWindowProc (21:59:19.427) - MainThread (9592):
+CustomWindow rawWindowProc called for unknown window 787876
+DEBUG - windowUtils._rawWindowProc (21:59:19.428) - MainThread (9592):
+CustomWindow rawWindowProc called for unknown window 787876
+DEBUG - windowUtils._rawWindowProc (21:59:19.429) - MainThread (9592):
+CustomWindow rawWindowProc called for unknown window 787876
+DEBUG - languageHandler.setLocale (21:59:19.506) - MainThread (9592):
+Win32 locale string from locale code is Chinese (Simplified)_China.936
+DEBUG - languageHandler._setPythonLocale (21:59:19.507) - MainThread (9592):
+set python locale to Chinese (Simplified)_China.936
+DEBUG - core.main (21:59:19.507) - MainThread (9592):
+Initializing garbageHandler
+DEBUGWARNING - appModuleHandler.getProcessHandleFromProcessId (21:59:19.513) - MainThread (9592):
+Unable to open process for processId 688
+Traceback (most recent call last):
+  File "appModuleHandler.pyc", line 201, in getProcessHandleFromProcessId
+PermissionError: [WinError 5] 拒绝访问。
+DEBUGWARNING - appModuleHandler.getProcessHandleFromProcessId (21:59:19.514) - MainThread (9592):
+Unable to get process handle for process 688 using window enumeration and subsequently getting process handle from that window
+Traceback (most recent call last):
+  File "appModuleHandler.pyc", line 214, in getProcessHandleFromProcessId
+RuntimeError: No window handle found for process 688 to create process handle
+DEBUG - core.main (21:59:19.523) - MainThread (9592):
+initializing Java Access Bridge support
+DEBUG - config.isInstalledCopy (21:59:19.528) - MainThread (9592):
+Unable to find isInstalledCopy registry key RegistryKey.INSTALLED_COPY- this is not an installed copy.
+INFO - core.main (21:59:19.660) - MainThread (9592):
+Java Access Bridge support initialized
+DEBUG - core.main (21:59:19.712) - MainThread (9592):
+Initializing legacy winConsole support
+DEBUG - core.main (21:59:19.825) - MainThread (9592):
+Initializing UIA support
+INFO - UIAHandler.UIAHandler.MTAThreadFunc (21:59:19.837) - UIAHandler.UIAHandler.MTAThread (11728):
+UIAutomation: IUIAutomation6
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:19.858) - UIAHandler.UIAHandler.MTAThread (11728):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - core.main (21:59:19.939) - MainThread (9592):
+Initializing IAccessible support
+DEBUG - core.main (21:59:19.941) - MainThread (9592):
+Initializing input core
+DEBUGWARNING - inputCore.InputManager.loadUserGestureMap (21:59:19.942) - MainThread (9592):
+No user gesture map
+DEBUG - core.main (21:59:19.942) - MainThread (9592):
+Initializing keyboard handler
+DEBUG - core.main (21:59:19.943) - MainThread (9592):
+initializing mouse handler
+DEBUG - core.main (21:59:19.973) - MainThread (9592):
+Initializing touchHandler
+DEBUG - config.isInstalledCopy (21:59:19.973) - MainThread (9592):
+Unable to find isInstalledCopy registry key RegistryKey.INSTALLED_COPY- this is not an installed copy.
+DEBUGWARNING - touchHandler.touchSupported (21:59:19.973) - MainThread (9592):
+Touch only supported on installed copies
+DEBUG - core.main (21:59:19.973) - MainThread (9592):
+Initializing global plugin handler
+DEBUG - _remoteClient.initialize (21:59:19.975) - MainThread (9592):
+Remote Access disabled. Not initializing.
+DEBUG - textUtils._wordSeg.initialize (21:59:19.975) - MainThread (9592):
+Initializing word segmentation module
+DEBUG - config.featureFlag._validateConfig_featureFlag (21:59:19.976) - wordSeg initializer textUtils._wordSeg.wordSegStrategy.ChineseWordSegmentationStrategy._initCppJieba (2592):
+Validating feature flag: DEFAULT, optionsEnum: WordNavigationUnitFlag, behaviorOfDefault: AUTO
+DEBUG - core.main (21:59:19.977) - MainThread (9592):
+Initializing core pump
+DEBUG - core.main (21:59:19.978) - MainThread (9592):
+Initializing watchdog
+DEBUG - core.main (21:59:19.982) - MainThread (9592):
+initializing updateCheck
+DEBUG - core.main (21:59:19.983) - MainThread (9592):
+NVDA user ID aa8689c0340b4c059d204245c565c2a6
+DEBUG - _magnifier.initialize (21:59:19.983) - MainThread (9592):
+Initializing magnifier
+INFO - core.main (21:59:19.985) - MainThread (9592):
+NVDA initialized
+DEBUG - core.main (21:59:19.985) - MainThread (9592):
+entering wx application main loop
+WARNING - logging._showwarning (21:59:19.985) - MainThread (9592):
+gui\message.pyc:132: DeprecationWarning: gui.message.messageBox is deprecated. Use gui.message.MessageDialog instead.
+
+DEBUG - gui.contextHelp.bindHelpEvent (21:59:19.987) - MainThread (9592):
+Did context help binding for MessageDialog
+DEBUG - gui.message.MessageDialog.ShowModal (21:59:20.058) - MainThread (9592):
+Adding <gui.message.MessageDialog object at 0x000002608FE15880> to instances.
+DEBUG - gui.message.MessageDialog.ShowModal (21:59:20.058) - MainThread (9592):
+Showing <gui.message.MessageDialog object at 0x000002608FE15880> as modal
+DEBUG - autoSettingsUtils.autoSettings.AutoSettings._registerConfigSaveAction (21:59:20.216) - MainThread (9592):
+registering pre_configSave action: <class 'visionEnhancementProviders.NVDAHighlighter.NVDAHighlighterSettings'>
+DEBUG - autoSettingsUtils.autoSettings.AutoSettings._loadSpecificSettings (21:59:20.226) - MainThread (9592):
+loading vision NVDAHighlighter
+DEBUG - autoSettingsUtils.autoSettings.AutoSettings._loadSpecificSettings (21:59:20.226) - MainThread (9592):
+Loaded settings for NVDAHighlighterSettings
+DEBUG - core._doPostNvdaStartupAction (21:59:20.227) - MainThread (9592):
+Notify of postNvdaStartup action
+IO - speech.speech.speak (21:59:20.255) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '未知的命令行参数', '对话框', 'NVDA 无法处理以下未知的命令行参数：--debug-log-speech', CancellableSpeech (still valid)]
+IO - speech.speech.speak (21:59:20.261) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '确定', '按钮', CancellableSpeech (still valid)]
+DEBUG - utils.schedule.callJobOnThread (22:00:00.263) - ScheduleThread (13140):
+Starting thread for job: _checkForUpdatableAddons on thread None
+DEBUG - gui.addonStoreGui.controls.messageDialogs.UpdatableAddonsDialog._checkForUpdatableAddons (22:00:00.264) - _checkForUpdatableAddons (7436):
+checking for updatable add-ons
+DEBUG - addonStore.dataManager._DataManager._getCacheHash (22:00:00.264) - _checkForUpdatableAddons (7436):
+Fetching add-on data from https://addonStore.nvaccess.org/cacheHash.json
+DEBUG - gui.addonStoreGui.controls.messageDialogs.UpdatableAddonsDialog._checkForUpdatableAddons (22:00:01.012) - _checkForUpdatableAddons (7436):
+no updatable add-ons found
+DEBUG - config.featureFlag._validateConfig_featureFlag (22:00:39.333) - Dummy-8 (5508):
+Validating feature flag: DEFAULT, optionsEnum: WindowsTerminalStrategyFlag, behaviorOfDefault: DIFFING
+DEBUG - config.featureFlag._validateConfig_featureFlag (22:00:40.636) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: ENABLED
+DEBUG - NVDAObjects.IAccessible.chromium.Document._get_treeInterceptorClass (22:00:40.636) - MainThread (9592):
+loadChromiumVBufOnBusyState feature flag is True, vBuf WILL be loaded when state of the document is busy.
+DEBUG - treeInterceptorHandler.update (22:00:40.637) - MainThread (9592):
+Adding new treeInterceptor to runningTable: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608FCCB4D0>
+DEBUG - virtualBuffers.VirtualBuffer._loadBuffer (22:00:40.643) - NVDAObjects.IAccessible.chromium.VirtualBuffer.loadBuffer (10956):
+Buffer load took 0.005 sec, 161 chars
+IO - speech.speech.speak (22:00:40.653) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+DEBUG - config.featureFlag._validateConfig_featureFlag (22:00:40.656) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: BoolFlag, behaviorOfDefault: DISABLED
+DEBUG - browseMode.BrowseModeDocumentTreeInterceptor._getInitialCaretPos (22:00:40.657) - MainThread (9592):
+No saved caret position for http://127.0.0.1:8765/apply.html
+IO - speech.speech.speak (22:00:40.658) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', CancellableSpeech (still valid)]
+DEBUG - config.featureFlag._validateConfig_featureFlag (22:00:40.659) - MainThread (9592):
+Validating feature flag: DEFAULT, optionsEnum: SayAllReadingUnitFlag, behaviorOfDefault: SENTENCE
+DEBUG - utils.urlUtils.getLinkType (22:00:40.660) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+DEBUG - utils.urlUtils.getLinkType (22:00:40.664) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+IO - speech.speech.speak (22:00:40.667) - MainThread (9592):
+Speaking [CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '横幅区 路标', '链接', LangChangeCommand ('en'), '汇联空间', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:00:40.669) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/spaces.html type is unknown.
+IO - speech.speech.speak (22:00:40.670) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '导航区 路标', '列表', '5 项', '链接', LangChangeCommand ('en'), '首页', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:00:40.686) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/membership.html type is unknown.
+IO - speech.speech.speak (22:00:40.687) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '空间与场地', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:00:40.690) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/resources.html type is unknown.
+IO - speech.speech.speak (22:00:40.691) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '会员权益', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:00:40.706) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/events.html type is unknown.
+IO - speech.speech.speak (22:00:40.708) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '资源对接', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:00:40.709) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/apply.html is an internal link.
+IO - speech.speech.speak (22:00:40.711) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '活动动态', CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '列表 离开']
+IO - speech.speech.speak (22:00:40.726) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '相同页', '链接', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:00:40.728) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '标题', '1 级', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:00:40.741) - MainThread (9592):
+Speaking [LangChangeCommand ('en'), '提交申请后，会员经理将在 3 个工作日内联系您。', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:00:40.741) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '区域', LangChangeCommand ('en'), '企业名称 *']
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IA2WindowHandle (22:01:13.533) - MainThread (9592):
+IAccessible2::windowHandle failed: (-2147467259, '未指定的错误', (None, None, None, 0, None))
+IO - speech.speech.speak (22:01:13.697) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '选择翻译目标语言']
+IO - speech.speech.speak (22:01:14.250) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '关闭']
+DEBUG - treeInterceptorHandler.killTreeInterceptor (22:02:05.061) - MainThread (9592):
+Killed treeInterceptor: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608FCCB4D0>
+IO - speech.speech.speak (22:02:05.078) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '未知的命令行参数', '对话框', 'NVDA 无法处理以下未知的命令行参数：--debug-log-speech', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:02:05.093) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '确定', '按钮', CancellableSpeech (still valid)]
+DEBUGWARNING - IAccessibleHandler.internalWinEventHandler._shouldGetEvents (22:02:08.255) - MainThread (9592):
+Foreground took too long to change. Foreground still 1246714 (#32770). Should be 3408364 (Chrome_WidgetWin_1)
+DEBUGWARNING - IAccessibleHandler.internalWinEventHandler._shouldGetEvents (22:02:08.423) - MainThread (9592):
+Foreground took too long to change. Foreground still 1246714 (#32770). Should be 3408364 (Chrome_WidgetWin_1)
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IA2WindowHandle (22:02:15.488) - MainThread (9592):
+IAccessible2::windowHandle failed: (-2147023174, 'RPC 服务器不可用。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:02:15.635) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '选择翻译目标语言']
+DEBUGWARNING - IAccessibleHandler.internalWinEventHandler._shouldGetEvents (22:02:15.664) - MainThread (9592):
+Foreground took too long to change. Foreground still 1246714 (#32770). Should be 853634 (Chrome_WidgetWin_1)
+IO - speech.speech.speak (22:02:15.805) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '翻译选项']
+DEBUGWARNING - garbageHandler._collectionCallback (22:02:15.810) - MainThread (9592):
+Found at least 12 unreachable objects in run
+IO - speech.speech.speak (22:02:15.839) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '关闭']
+DEBUG - speech.manager.SpeechManager._handleIndex (22:02:16.379) - MainThread (9592):
+Unknown index 24, speech probably cancelled from main thread.
+IO - speech.speech.speak (22:02:16.693) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '要恢复页面吗？']
+DEBUG - appModuleHandler.cleanup (22:02:16.709) - MainThread (9592):
+application chrome closed
+DEBUG - NVDAObjects.IAccessible.chromium.Document._get_treeInterceptorClass (22:02:16.746) - MainThread (9592):
+loadChromiumVBufOnBusyState feature flag is True, vBuf WILL be loaded when state of the document is busy.
+DEBUG - treeInterceptorHandler.update (22:02:16.747) - MainThread (9592):
+Adding new treeInterceptor to runningTable: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608FB55A90>
+DEBUG - virtualBuffers.VirtualBuffer._loadBuffer (22:02:16.752) - NVDAObjects.IAccessible.chromium.VirtualBuffer.loadBuffer (6432):
+Buffer load took 0.004 sec, 161 chars
+IO - speech.speech.speak (22:02:16.765) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+DEBUG - browseMode.BrowseModeDocumentTreeInterceptor._getInitialCaretPos (22:02:16.766) - MainThread (9592):
+No saved caret position for http://127.0.0.1:8765/apply.html
+IO - speech.speech.speak (22:02:16.767) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', CancellableSpeech (still valid)]
+DEBUG - utils.urlUtils.getLinkType (22:02:16.771) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+DEBUG - utils.urlUtils.getLinkType (22:02:16.783) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+IO - speech.speech.speak (22:02:16.785) - MainThread (9592):
+Speaking [CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '横幅区 路标', '链接', LangChangeCommand ('en'), '汇联空间', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:02:16.790) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/spaces.html type is unknown.
+IO - speech.speech.speak (22:02:16.791) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '导航区 路标', '列表', '5 项', '链接', LangChangeCommand ('en'), '首页', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:02:16.807) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/membership.html type is unknown.
+IO - speech.speech.speak (22:02:16.810) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '空间与场地', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:02:16.812) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/resources.html type is unknown.
+IO - speech.speech.speak (22:02:16.814) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '会员权益', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:02:16.840) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/events.html type is unknown.
+IO - speech.speech.speak (22:02:16.842) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '资源对接', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:02:16.844) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/apply.html is an internal link.
+IO - speech.speech.speak (22:02:16.845) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '活动动态', CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '列表 离开']
+IO - speech.speech.speak (22:02:16.874) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '相同页', '链接', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:02:16.876) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '标题', '1 级', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:02:16.908) - MainThread (9592):
+Speaking [LangChangeCommand ('en'), '提交申请后，会员经理将在 3 个工作日内联系您。', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:02:16.909) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '区域', LangChangeCommand ('en'), '企业名称 *']
+IO - speech.speech.speak (22:02:17.035) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '关闭']
+IO - speech.speech.speak (22:02:17.592) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '区域', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:02:17.606) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '要恢复页面吗？', '警告', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:02:17.632) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '恢复', '区域', '不可用', '，1 之 1 项', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:02:17.915) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+DEBUG - utils.urlUtils.getLinkType (22:02:17.918) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+IO - speech.speech.speak (22:02:17.923) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '横幅区 路标', '链接', LangChangeCommand ('en'), '汇联空间']
+IO - speech.speech.speak (22:02:22.209) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:02:22.216) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:02:22.223) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业名称 *', '编辑框', CancellableSpeech (still valid), '空白']
+DEBUG - browseMode.BrowseModeDocumentTreeInterceptor.terminate (22:03:44.995) - MainThread (9592):
+Saving caret position Offsets(startOffset=61, endOffset=61) for document at http://127.0.0.1:8765/apply.html
+DEBUG - treeInterceptorHandler.killTreeInterceptor (22:03:44.996) - MainThread (9592):
+Killed treeInterceptor: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608FB55A90>
+IO - speech.speech.speak (22:03:45.016) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '未知的命令行参数', '对话框', 'NVDA 无法处理以下未知的命令行参数：--debug-log-speech', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:03:45.033) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '确定', '按钮', CancellableSpeech (still valid)]
+DEBUG - appModuleHandler.cleanup (22:03:50.068) - MainThread (9592):
+application chrome closed
+DEBUG - NVDAObjects.IAccessible.chromium.Document._get_treeInterceptorClass (22:03:50.107) - MainThread (9592):
+loadChromiumVBufOnBusyState feature flag is True, vBuf WILL be loaded when state of the document is busy.
+DEBUG - treeInterceptorHandler.update (22:03:50.110) - MainThread (9592):
+Adding new treeInterceptor to runningTable: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608F85E850>
+DEBUG - virtualBuffers.VirtualBuffer._loadBuffer (22:03:50.118) - NVDAObjects.IAccessible.chromium.VirtualBuffer.loadBuffer (9156):
+Buffer load took 0.007 sec, 161 chars
+IO - speech.speech.speak (22:03:50.138) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+DEBUG - browseMode.BrowseModeDocumentTreeInterceptor._getInitialCaretPos (22:03:50.206) - MainThread (9592):
+No saved caret position for http://127.0.0.1:8765/apply.html
+IO - speech.speech.speak (22:03:50.245) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', CancellableSpeech (still valid)]
+DEBUG - utils.urlUtils.getLinkType (22:03:50.248) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+DEBUG - utils.urlUtils.getLinkType (22:03:50.254) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+IO - speech.speech.speak (22:03:50.256) - MainThread (9592):
+Speaking [CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '横幅区 路标', '链接', LangChangeCommand ('en'), '汇联空间', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:03:50.260) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/spaces.html type is unknown.
+IO - speech.speech.speak (22:03:50.262) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '导航区 路标', '列表', '5 项', '链接', LangChangeCommand ('en'), '首页', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:03:50.288) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/membership.html type is unknown.
+IO - speech.speech.speak (22:03:50.291) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '空间与场地', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:03:50.294) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/resources.html type is unknown.
+IO - speech.speech.speak (22:03:50.297) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '会员权益', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:03:50.319) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/events.html type is unknown.
+IO - speech.speech.speak (22:03:50.322) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '资源对接', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:03:50.324) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/apply.html is an internal link.
+IO - speech.speech.speak (22:03:50.327) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '活动动态', CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '列表 离开']
+IO - speech.speech.speak (22:03:50.355) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '相同页', '链接', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:03:50.359) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '标题', '1 级', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:03:50.370) - MainThread (9592):
+Speaking [LangChangeCommand ('en'), '提交申请后，会员经理将在 3 个工作日内联系您。', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:03:50.372) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '区域', LangChangeCommand ('en'), '企业名称 *']
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IA2WindowHandle (22:03:52.450) - MainThread (9592):
+IAccessible2::windowHandle failed: (-2147023174, 'RPC 服务器不可用。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:03:53.964) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '翻译选项']
+IO - speech.speech.speak (22:03:54.182) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '关闭']
+IO - speech.speech.speak (22:03:54.529) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '区域', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:03:54.540) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '翻译此页？', '警告', '此对话框目前未被聚焦。按 Alt+Shift+A 即可聚焦于此对话框。', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:03:54.568) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '英语', '区域', '不可用', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:03:54.575) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '英语', '区域', '不可用', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:03:54.867) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+DEBUG - utils.urlUtils.getLinkType (22:03:54.871) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+IO - speech.speech.speak (22:03:54.873) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '横幅区 路标', '链接', LangChangeCommand ('en'), '汇联空间']
+IO - speech.speech.speak (22:04:28.215) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:04:28.267) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:04:28.398) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:04:29.444) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+DEBUG - NVDAObjects.IAccessible.chromium.Document._get_treeInterceptorClass (22:04:29.710) - MainThread (9592):
+loadChromiumVBufOnBusyState feature flag is True, vBuf WILL be loaded when state of the document is busy.
+DEBUG - treeInterceptorHandler.update (22:04:29.712) - MainThread (9592):
+Adding new treeInterceptor to runningTable: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608FE99E00>
+DEBUG - virtualBuffers.VirtualBuffer._loadBuffer (22:04:29.758) - NVDAObjects.IAccessible.chromium.VirtualBuffer.loadBuffer (12116):
+Buffer load took 0.031 sec, 3767 chars
+IO - speech.speech.speak (22:04:29.888) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:04:29.897) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '按钮']
+DEBUGWARNING - garbageHandler._collectionCallback (22:04:29.924) - MainThread (9592):
+Found at least 45 unreachable objects in run
+DEBUG - characterProcessing.SymbolDictionaryDefinition._initSymbols (22:04:29.982) - MainThread (9592):
+No 'user' data for locale 'zh_CN'
+DEBUG - browseMode.BrowseModeDocumentTreeInterceptor._getInitialCaretPos (22:04:30.178) - MainThread (9592):
+No saved caret position for file:///D:/Program%20Files%20(x86)/WorkBuddy/versions/5.12.3/resources/app.asar/renderer/index.html?locale=zh-CN&wbSeedToken=6f52c6cae8569b38970a0f5e407639b0&accountSnapshot=%257B%2522version%2522%253A1%252C%2522uid%2522%253A%252291c100a8-5d6a-443f-a5bd-b081c1e1581f%2522%252C%2522nickname%2522%253A%2522Michael%2522%252C%2522type%2522%253A%2522personal%2522%252C%2522editionType%2522%253A%2522buddyonevip%2522%252C%2522avatarUrl%2522%253A%2522https%253A%252F%252Fworkbuddy-bga-1258344699.cos.ap-beijing.myqcloud.com%252Fattachments%252F91c100a8-5d6a-443f-a5bd-b081c1e1581f%252F1795057520_b12558dc%252Fwechat_avatar.jpg%253Fq-sign-algorithm%253Dsha1%2526q-ak%253DAKID6A1d7VrU8gw1tYzKapy22sb7RZUQAfut%2526q-sign-time%253D1796374577%25253B1796979377%2526q-key-time%253D1796374577%25253B1796979377%2526q-header-list%253Dhost%2526q-url-param-list%253D%2526q-signature%253Dca4a422be588c05d1589e4bc7654fffda20b7e84%2522%252C%2522isAdmin%2522%253Afalse%252C%2522oneidAccountId%2522%253A%2522%2522%252C%2522enableArdotDesign%2522%253Atrue%252C%2522showDefaultPermission%2522%253Atrue%252C%2522savedAt%2522%253A1796374577466%257D
+IO - speech.speech.speak (22:04:30.179) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:04:30.194) - MainThread (9592):
+Speaking [CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '按钮', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.203) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '按钮', LangChangeCommand ('zh_CN'), '分析丢失标书情况并检查修改影响5小时前', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.229) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '按钮', LangChangeCommand ('zh_CN'), '查看更多 (143)', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.255) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '分组', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.279) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '菜单按钮', '已折叠', '子菜单', '图形', 'Michael', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.287) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '菜单按钮', '已折叠', '子菜单', '可点击', LangChangeCommand ('zh_CN'), 'Michael', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.348) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '按钮', '已折叠', '消息中心', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.355) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '按钮', '已折叠', '打开对话框', '扫码 WorkBuddy 小程序', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.392) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '调整导航宽度', '分隔符', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:04:30.393) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:31.286) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:40.886) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:47.099) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:52.445) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:54.953) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:04:56.846) - MainThread (9592):
+Speaking [LangChangeCommand ('zh_CN'), '中标订单 3063 交付要求说明', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:56.847) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:04:58.971) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:04:58.973) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:05:37.571) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', '收起', '按钮']
+IO - speech.speech.speak (22:05:42.510) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:05:42.511) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - inputCore.InputManager.executeGesture (22:05:49.439) - winInputHook (2816):
+Input: kb(desktop):g
+IO - speech.speech.speak (22:05:49.488) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:05:49.562) - winInputHook (2816):
+Input: kb(desktop):m
+IO - inputCore.InputManager.executeGesture (22:05:49.719) - winInputHook (2816):
+Input: kb(desktop):w
+IO - inputCore.InputManager.executeGesture (22:05:49.886) - winInputHook (2816):
+Input: kb(desktop):w
+IO - inputCore.InputManager.executeGesture (22:05:50.106) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:05:50.225) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '两']
+IO - inputCore.InputManager.executeGesture (22:05:50.589) - winInputHook (2816):
+Input: kb(desktop):l
+IO - speech.speech.speak (22:05:50.642) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:05:50.701) - winInputHook (2816):
+Input: kb(desktop):w
+IO - inputCore.InputManager.executeGesture (22:05:50.980) - winInputHook (2816):
+Input: kb(desktop):x
+IO - inputCore.InputManager.executeGesture (22:05:51.154) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:05:51.336) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '轮']
+IO - inputCore.InputManager.executeGesture (22:06:01.258) - winInputHook (2816):
+Input: kb(desktop):p
+IO - speech.speech.speak (22:06:01.311) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:06:01.434) - winInputHook (2816):
+Input: kb(desktop):p
+IO - inputCore.InputManager.executeGesture (22:06:01.476) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:06:01.597) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '之']
+IO - inputCore.InputManager.executeGesture (22:06:01.828) - winInputHook (2816):
+Input: kb(desktop):r
+IO - speech.speech.speak (22:06:01.859) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:06:02.067) - winInputHook (2816):
+Input: kb(desktop):g
+IO - inputCore.InputManager.executeGesture (22:06:02.178) - winInputHook (2816):
+Input: kb(desktop):k
+IO - inputCore.InputManager.executeGesture (22:06:02.189) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:06:02.328) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '后']
+IO - inputCore.InputManager.executeGesture (22:06:02.966) - winInputHook (2816):
+Input: kb(desktop):x
+IO - speech.speech.speak (22:06:03.011) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:06:03.094) - winInputHook (2816):
+Input: kb(desktop):n
+IO - inputCore.InputManager.executeGesture (22:06:03.352) - winInputHook (2816):
+Input: kb(desktop):i
+IO - inputCore.InputManager.executeGesture (22:06:03.553) - winInputHook (2816):
+Input: kb(desktop):p
+IO - speech.speech.speak (22:06:03.639) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '幻觉']
+IO - inputCore.InputManager.executeGesture (22:06:03.650) - winInputHook (2816):
+Input: kb(desktop):space
+DEBUGWARNING - languageHandler.getLanguageDescription (22:06:03.696) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:06:03.697) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'space', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:06:04.364) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:06:04.474) - MainThread (9592):
+Caret move detected using event. Elapsed 0.0225594 sec, retries 5
+IO - speech.speech.speak (22:06:04.475) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'space', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:06:06.778) - winInputHook (2816):
+Input: kb(desktop):v
+IO - speech.speech.speak (22:06:06.828) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:06:06.867) - winInputHook (2816):
+Input: kb(desktop):c
+IO - inputCore.InputManager.executeGesture (22:06:07.365) - winInputHook (2816):
+Input: kb(desktop):s
+IO - inputCore.InputManager.executeGesture (22:06:07.481) - winInputHook (2816):
+Input: kb(desktop):k
+IO - inputCore.InputManager.executeGesture (22:06:08.228) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:06:08.328) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '即可']
+IO - inputCore.InputManager.executeGesture (22:06:08.542) - winInputHook (2816):
+Input: kb(desktop):f
+IO - speech.speech.speak (22:06:08.602) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:06:08.739) - winInputHook (2816):
+Input: kb(desktop):h
+IO - inputCore.InputManager.executeGesture (22:06:09.276) - winInputHook (2816):
+Input: kb(desktop):r
+IO - inputCore.InputManager.executeGesture (22:06:09.377) - winInputHook (2816):
+Input: kb(desktop):u
+IO - speech.speech.speak (22:06:09.478) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '直接']
+IO - inputCore.InputManager.executeGesture (22:06:10.040) - winInputHook (2816):
+Input: kb(desktop):capsLock
+IO - speech.speech.speak (22:06:10.090) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '大写锁定 开']
+IO - inputCore.InputManager.executeGesture (22:06:10.250) - winInputHook (2816):
+Input: kb(desktop):p
+DEBUGWARNING - languageHandler.getLanguageDescription (22:06:10.271) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:06:10.272) - MainThread (9592):
+Speaking [PitchCommand(offset=30), CharacterModeCommand(True), LangChangeCommand ('cmn'), 'P', PitchCommand(), EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:06:10.581) - winInputHook (2816):
+Input: kb(desktop):o
+IO - speech.speech.speak (22:06:10.595) - MainThread (9592):
+Speaking [PitchCommand(offset=30), CharacterModeCommand(True), LangChangeCommand ('cmn'), 'O', PitchCommand(), EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:06:11.067) - winInputHook (2816):
+Input: kb(desktop):s
+IO - speech.speech.speak (22:06:11.072) - MainThread (9592):
+Speaking [PitchCommand(offset=30), CharacterModeCommand(True), LangChangeCommand ('cmn'), 'S', PitchCommand(), EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:06:11.336) - winInputHook (2816):
+Input: kb(desktop):t
+IO - speech.speech.speak (22:06:11.361) - MainThread (9592):
+Speaking [PitchCommand(offset=30), CharacterModeCommand(True), LangChangeCommand ('cmn'), 'T', PitchCommand(), EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:06:11.639) - winInputHook (2816):
+Input: kb(desktop):capsLock
+IO - speech.speech.speak (22:06:11.695) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '大写锁定 关']
+IO - inputCore.InputManager.executeGesture (22:06:14.766) - winInputHook (2816):
+Input: kb(desktop):enter
+DEBUG - editableText.EditableText._hasCaretMoved (22:06:14.869) - MainThread (9592):
+Caret move detected using event. Elapsed 0.0450735 sec, retries 7
+IO - speech.speech.speak (22:06:14.930) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:06:14.931) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speakTypedCharacters (22:06:14.985) - MainThread (9592):
+typed word: POST
+IO - speech.speech.speak (22:06:37.700) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:06:37.702) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:06:39.750) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:06:39.751) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:06:46.231) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:06:46.235) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:06:48.186) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:06:48.188) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:07:03.569) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '中标订单 3063 交付要求说明', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:07:03.571) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:07:04.301) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '中标订单 3063 交付要求说明 本地电脑 更新于 2026/12/04 22:06:15']
+IO - speech.speech.speak (22:07:04.782) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:07:04.784) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:07:24.229) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:07:25.100) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:07:25.102) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:07:28.023) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:07:28.025) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:07:32.873) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:07:32.875) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:07:33.926) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '处理订单 #3234 会员平台无障碍检查交付 本地电脑 更新于 2026/12/04 20:49:28']
+DEBUG - appModuleHandler.cleanup (22:07:35.648) - MainThread (9592):
+application chrome closed
+DEBUG - treeInterceptorHandler.killTreeInterceptor (22:07:35.825) - MainThread (9592):
+Killed treeInterceptor: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x000002608F85E850>
+IO - speech.speech.speak (22:07:36.007) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:07:36.008) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:07:36.943) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+INFO - watchdog.waitForFreezeRecovery (22:07:37.494) - watchdog (10720):
+Starting freeze recovery after 0.5005067999954917 seconds.
+DEBUGWARNING - watchdog.waitForFreezeRecovery (22:07:37.519) - watchdog (10720):
+Listing stacks for Python threads:
+Python stack for thread 11828 (watchdog.CancellableCallThread.execute(<WinFunctionType object at 0x000002609074E340>)):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "watchdog.pyc", line 393, in run
+  File "threading.pyc", line 660, in wait
+  File "threading.pyc", line 359, in wait
+
+Python stack for thread 10720 (watchdog):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "watchdog.pyc", line 168, in _watcher
+  File "watchdog.pyc", line 175, in waitForFreezeRecovery
+  File "logHandler.pyc", line 66, in getFormattedStacksForAllThreads
+
+Python stack for thread 2816 (winInputHook):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "winInputHook.pyc", line 123, in hookThreadFunc
+
+Python stack for thread 11728 (UIAHandler.UIAHandler.MTAThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "UIAHandler\__init__.pyc", line 576, in MTAThreadFunc
+  File "queue.pyc", line 199, in get
+  File "threading.pyc", line 359, in wait
+
+Python stack for thread 8216 (ThreadPoolExecutor-0_0):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "concurrent\futures\thread.pyc", line 90, in _worker
+
+Python stack for thread 8076 (synthDrivers._espeak.BgThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "synthDrivers\_espeak.pyc", line 208, in run
+  File "queue.pyc", line 199, in get
+  File "threading.pyc", line 359, in wait
+
+Python stack for thread 3628 (hwIo.ioThread.IoThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "hwIo\ioThread.pyc", line 265, in run
+
+Python stack for thread 4116 (Thread-2 (run_forever)):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "asyncio\base_events.pyc", line 684, in run_forever
+  File "asyncio\base_events.pyc", line 2023, in _run_once
+  File "asyncio\windows_events.pyc", line 446, in select
+  File "asyncio\windows_events.pyc", line 778, in _poll
+
+Python stack for thread 13140 (ScheduleThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "utils\schedule.pyc", line 88, in run
+
+Python stack for thread 9592 (MainThread):
+  File "nvda.pyw", line 310, in <module>
+  File "core.pyc", line 1089, in main
+  File "wx\core.pyc", line 2254, in MainLoop
+  File "wx\core.pyc", line 3425, in <lambda>
+  File "core.pyc", line 147, in doStartupDialogs
+  File "gui\message.pyc", line 137, in messageBox
+  File "gui\guiHelper.pyc", line 518, in wxCallOnMain
+  File "gui\guiHelper.pyc", line 512, in functionWrapper
+  File "gui\message.pyc", line 1331, in _messageBoxShim
+  File "gui\message.pyc", line 773, in ShowModal
+  File "gui\message.pyc", line 65, in funcWrapper
+  File "gui\message.pyc", line 98, in displayDialogAsModal
+  File "wx\core.pyc", line 3425, in <lambda>
+  File "core.pyc", line 1012, in processRequest
+  File "core.pyc", line 1027, in Notify
+  File "IAccessibleHandler\__init__.pyc", line 1091, in pumpAll
+  File "IAccessibleHandler\__init__.pyc", line 675, in processGenericWinEvent
+  File "IAccessibleHandler\__init__.pyc", line 599, in winEventToNVDAEvent
+  File "NVDAObjects\IAccessible\__init__.pyc", line 87, in getNVDAObjectFromEvent
+  File "NVDAObjects\__init__.pyc", line 112, in __call__
+  File "NVDAObjects\IAccessible\__init__.pyc", line 739, in findOverlayClasses
+  File "comtypes\_post_coinit\misc.pyc", line 76, in QueryService
+  File "monkeyPatches\comtypesMonkeyPatches.pyc", line 33, in __call__
+
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:07:37.728) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:07:37.733) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:07:37.735) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:07:37.738) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:07:37.782) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', CancellableSpeech (still valid)]
+INFO - watchdog.waitForFreezeRecovery (22:07:37.793) - watchdog (10720):
+Recovered from freeze after 0.7993836999958148 seconds.
+DEBUG - NVDAObjects.IAccessible.chromium.Document._get_treeInterceptorClass (22:07:37.951) - MainThread (9592):
+loadChromiumVBufOnBusyState feature flag is True, vBuf WILL be loaded when state of the document is busy.
+DEBUG - treeInterceptorHandler.update (22:07:37.952) - MainThread (9592):
+Adding new treeInterceptor to runningTable: <NVDAObjects.IAccessible.chromium.ChromeVBuf object at 0x0000026091D942B0>
+DEBUG - virtualBuffers.VirtualBuffer._loadBuffer (22:07:37.961) - NVDAObjects.IAccessible.chromium.VirtualBuffer.loadBuffer (8772):
+Buffer load took 0.008 sec, 161 chars
+DEBUG - browseMode.BrowseModeDocumentTreeInterceptor._getInitialCaretPos (22:07:38.032) - MainThread (9592):
+No saved caret position for http://127.0.0.1:8765/apply.html
+IO - speech.speech.speak (22:07:38.074) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', CancellableSpeech (still valid)]
+DEBUG - utils.urlUtils.getLinkType (22:07:38.077) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+DEBUGWARNING - garbageHandler._collectionCallback (22:07:38.094) - MainThread (9592):
+Found at least 34 unreachable objects in run
+DEBUG - utils.urlUtils.getLinkType (22:07:38.096) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/index.html type is unknown.
+IO - speech.speech.speak (22:07:38.099) - MainThread (9592):
+Speaking [CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '横幅区 路标', '链接', LangChangeCommand ('en'), '汇联空间', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:07:38.101) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/spaces.html type is unknown.
+IO - speech.speech.speak (22:07:38.104) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '导航区 路标', '列表', '5 项', '链接', LangChangeCommand ('en'), '首页', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:07:38.129) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/membership.html type is unknown.
+IO - speech.speech.speak (22:07:38.132) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '空间与场地', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:07:38.134) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/resources.html type is unknown.
+IO - speech.speech.speak (22:07:38.137) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '会员权益', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:07:38.164) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/events.html type is unknown.
+IO - speech.speech.speak (22:07:38.166) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '资源对接', CallbackCommand(name=say-all:lineReached)]
+DEBUG - utils.urlUtils.getLinkType (22:07:38.169) - MainThread (9592):
+getLinkType: http://127.0.0.1:8765/apply.html is an internal link.
+IO - speech.speech.speak (22:07:38.171) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '链接', LangChangeCommand ('en'), '活动动态', CallbackCommand(name=say-all:lineReached), LangChangeCommand ('cmn'), '列表 离开']
+IO - speech.speech.speak (22:07:38.197) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '相同页', '链接', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:07:38.201) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '标题', '1 级', LangChangeCommand ('en'), '入会申请', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:07:38.232) - MainThread (9592):
+Speaking [LangChangeCommand ('en'), '提交申请后，会员经理将在 3 个工作日内联系您。', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (22:07:38.233) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '区域', LangChangeCommand ('en'), '企业名称 *']
+IO - speech.speech.speak (22:07:48.312) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:07:48.319) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:07:48.325) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业名称 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:08:14.911) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:08:15.088) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:08:15.753) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+DEBUGWARNING - IAccessibleHandler.internalWinEventHandler._shouldGetEvents (22:08:15.890) - MainThread (9592):
+Foreground took too long to change. Foreground still 329356 (Chrome_WidgetWin_1). Should be 3539436 (Chrome_WidgetWin_1)
+IO - speech.speech.speak (22:08:16.539) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:08:16.619) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:08:17.717) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:08:18.704) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:08:23.235) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:08:23.238) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:08:25.556) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:08:25.558) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:08:29.047) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '中标订单 3063 交付要求说明', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:08:29.049) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:08:30.132) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '中标订单 3063 交付要求说明 本地电脑 更新于 2026/12/04 22:06:15']
+IO - speech.speech.speak (22:08:30.591) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:08:30.593) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:08:40.352) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:08:43.057) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:08:43.151) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:08:44.111) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:08:44.709) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:08:44.786) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:08:45.914) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:08:53.250) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:08:53.399) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:08:53.407) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:08:53.411) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:08:53.415) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:08:53.420) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:08:53.426) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业名称 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:09:39.273) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空间需求 ']
+IO - speech.speech.speak (22:09:39.868) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:09:39.965) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:09:40.262) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:09:40.788) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:09:41.622) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:09:41.742) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:09:42.963) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:09:51.243) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:09:51.248) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:09:54.009) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:09:54.012) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:09:59.329) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '停止', '按钮']
+IO - speech.speech.speak (22:10:08.978) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:10:08.979) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - inputCore.InputManager.executeGesture (22:10:10.371) - winInputHook (2816):
+Input: kb(desktop):w
+IO - speech.speech.speak (22:10:10.433) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:10.625) - winInputHook (2816):
+Input: kb(desktop):q
+IO - inputCore.InputManager.executeGesture (22:10:10.759) - winInputHook (2816):
+Input: kb(desktop):i
+IO - inputCore.InputManager.executeGesture (22:10:10.813) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:10.936) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '你']
+IO - inputCore.InputManager.executeGesture (22:10:12.262) - winInputHook (2816):
+Input: kb(desktop):f
+IO - speech.speech.speak (22:10:12.300) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:12.319) - winInputHook (2816):
+Input: kb(desktop):d
+IO - inputCore.InputManager.executeGesture (22:10:12.614) - winInputHook (2816):
+Input: kb(desktop):s
+IO - inputCore.InputManager.executeGesture (22:10:12.786) - winInputHook (2816):
+Input: kb(desktop):v
+IO - speech.speech.speak (22:10:12.973) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '需要']
+IO - inputCore.InputManager.executeGesture (22:10:17.888) - winInputHook (2816):
+Input: kb(desktop):d
+IO - speech.speech.speak (22:10:17.934) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:17.961) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:18.064) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '在']
+IO - inputCore.InputManager.executeGesture (22:10:19.189) - winInputHook (2816):
+Input: kb(desktop):r
+IO - speech.speech.speak (22:10:19.233) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:19.397) - winInputHook (2816):
+Input: kb(desktop):s
+IO - inputCore.InputManager.executeGesture (22:10:19.552) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:19.656) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '打']
+IO - inputCore.InputManager.executeGesture (22:10:19.747) - winInputHook (2816):
+Input: kb(desktop):g
+IO - speech.speech.speak (22:10:19.801) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:19.895) - winInputHook (2816):
+Input: kb(desktop):a
+IO - inputCore.InputManager.executeGesture (22:10:20.063) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:20.168) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '开']
+IO - inputCore.InputManager.executeGesture (22:10:20.237) - winInputHook (2816):
+Input: kb(desktop):r
+IO - speech.speech.speak (22:10:20.272) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:20.338) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:20.431) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '的']
+IO - inputCore.InputManager.executeGesture (22:10:21.131) - winInputHook (2816):
+Input: kb(desktop):d
+IO - speech.speech.speak (22:10:21.165) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:21.276) - winInputHook (2816):
+Input: kb(desktop):m
+IO - inputCore.InputManager.executeGesture (22:10:21.384) - winInputHook (2816):
+Input: kb(desktop):d
+IO - inputCore.InputManager.executeGesture (22:10:21.492) - winInputHook (2816):
+Input: kb(desktop):m
+IO - speech.speech.speak (22:10:21.581) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '页面']
+IO - inputCore.InputManager.executeGesture (22:10:22.329) - winInputHook (2816):
+Input: kb(desktop):h
+IO - inputCore.InputManager.executeGesture (22:10:22.384) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:22.507) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '上']
+IO - speech.speech.speak (22:10:22.508) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:23.355) - winInputHook (2816):
+Input: kb(desktop):w
+IO - speech.speech.speak (22:10:23.391) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:23.568) - winInputHook (2816):
+Input: kb(desktop):d
+IO - inputCore.InputManager.executeGesture (22:10:23.877) - winInputHook (2816):
+Input: kb(desktop):t
+IO - inputCore.InputManager.executeGesture (22:10:24.020) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:24.178) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '做']
+IO - inputCore.InputManager.executeGesture (22:10:24.212) - winInputHook (2816):
+Input: kb(desktop):w
+IO - inputCore.InputManager.executeGesture (22:10:24.318) - winInputHook (2816):
+Input: kb(desktop):f
+IO - speech.speech.speak (22:10:24.377) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:24.558) - winInputHook (2816):
+Input: kb(desktop):t
+IO - inputCore.InputManager.executeGesture (22:10:24.844) - winInputHook (2816):
+Input: kb(desktop):c
+IO - speech.speech.speak (22:10:24.943) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '什么']
+IO - inputCore.InputManager.executeGesture (22:10:24.982) - winInputHook (2816):
+Input: kb(desktop):space
+DEBUGWARNING - languageHandler.getLanguageDescription (22:10:25.056) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:10:25.056) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'space', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:10:25.702) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:10:25.771) - MainThread (9592):
+Caret move detected using event. Elapsed 0.0208409 sec, retries 5
+IO - speech.speech.speak (22:10:25.773) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'space', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:10:27.128) - winInputHook (2816):
+Input: kb(desktop):shift+/
+IO - inputCore.InputManager.executeGesture (22:10:31.558) - winInputHook (2816):
+Input: kb(desktop):s
+IO - speech.speech.speak (22:10:31.623) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:31.631) - winInputHook (2816):
+Input: kb(desktop):k
+IO - inputCore.InputManager.executeGesture (22:10:32.257) - winInputHook (2816):
+Input: kb(desktop):n
+IO - inputCore.InputManager.executeGesture (22:10:32.519) - winInputHook (2816):
+Input: kb(desktop):y
+IO - speech.speech.speak (22:10:32.622) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可以']
+IO - inputCore.InputManager.executeGesture (22:10:33.379) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:10:33.437) - MainThread (9592):
+Caret move detected using event. Elapsed 0.0192754 sec, retries 5
+DEBUGWARNING - languageHandler.getLanguageDescription (22:10:33.439) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:10:33.440) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '以', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:10:33.520) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:10:33.578) - MainThread (9592):
+Caret move detected using event. Elapsed 0.0218384 sec, retries 5
+IO - speech.speech.speak (22:10:33.580) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '可', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:10:33.895) - winInputHook (2816):
+Input: kb(desktop):q
+IO - inputCore.InputManager.executeGesture (22:10:33.983) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:34.095) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '我']
+IO - speech.speech.speak (22:10:34.096) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:34.459) - winInputHook (2816):
+Input: kb(desktop):s
+IO - speech.speech.speak (22:10:34.504) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:34.528) - winInputHook (2816):
+Input: kb(desktop):k
+IO - inputCore.InputManager.executeGesture (22:10:34.723) - winInputHook (2816):
+Input: kb(desktop):n
+IO - inputCore.InputManager.executeGesture (22:10:34.958) - winInputHook (2816):
+Input: kb(desktop):y
+IO - inputCore.InputManager.executeGesture (22:10:35.027) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:35.072) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可以']
+DEBUGWARNING - languageHandler.getLanguageDescription (22:10:35.103) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:10:35.103) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'space', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:10:35.827) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:10:35.888) - MainThread (9592):
+Caret move detected using event. Elapsed 0.020283 sec, retries 5
+IO - speech.speech.speak (22:10:35.890) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'space', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:10:36.360) - winInputHook (2816):
+Input: kb(desktop):f
+IO - speech.speech.speak (22:10:36.432) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:36.452) - winInputHook (2816):
+Input: kb(desktop):l
+IO - inputCore.InputManager.executeGesture (22:10:36.632) - winInputHook (2816):
+Input: kb(desktop):e
+IO - inputCore.InputManager.executeGesture (22:10:36.833) - winInputHook (2816):
+Input: kb(desktop):g
+IO - speech.speech.speak (22:10:36.927) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '协助']
+IO - inputCore.InputManager.executeGesture (22:10:37.364) - winInputHook (2816):
+Input: kb(desktop):w
+IO - speech.speech.speak (22:10:37.400) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:10:37.608) - winInputHook (2816):
+Input: kb(desktop):q
+IO - inputCore.InputManager.executeGesture (22:10:37.710) - winInputHook (2816):
+Input: kb(desktop):i
+IO - inputCore.InputManager.executeGesture (22:10:37.771) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:10:37.872) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '你']
+IO - inputCore.InputManager.executeGesture (22:10:38.587) - winInputHook (2816):
+Input: kb(desktop):enter
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IA2Attributes (22:10:38.651) - MainThread (9592):
+IAccessibleObject.attributes COMError (-2147467259, '未指定的错误', (None, None, None, 0, None))
+DEBUG - editableText.EditableText._hasCaretMoved (22:10:38.713) - MainThread (9592):
+Caret move detected using bookmarks. Elapsed 0.0613482 sec, retries 8
+IO - speech.speech.speak (22:10:38.755) - MainThread (9592):
+Speaking [LangChangeCommand ('zh_CN'), '\ufeff']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:10:38.755) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:10:41.710) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '中标订单 3063 交付要求说明', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:10:41.716) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:10:43.315) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:10:43.317) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:11:48.196) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:11:48.198) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:11:49.328) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:11:49.330) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:12:28.627) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:12:28.942) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:12:29.248) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:29.253) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:29.258) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:29.260) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:12:29.265) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:12:29.269) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业名称 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:12:30.081) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '127.0.0.1:8765/apply.html']
+IO - speech.speech.speak (22:12:30.432) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '区域', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:30.530) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '工具栏', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:30.551) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '地址和搜索栏', '编辑框', '依次按 Tab 键和 Enter 键即可询问AI 模式。按向上键或向下键即可浏览自动补全建议。输入内容即可自动补全。。', 'Ctrl+', CharacterModeCommand(True), 'L', CharacterModeCommand(False), CancellableSpeech (still valid), '127.0.0.1:8765/apply.html 已选择']
+IO - speech.speech.speak (22:12:32.581) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:32.585) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:12:32.590) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:12:32.594) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业名称 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:12:32.626) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid), LangChangeCommand ('en'), '￼']
+IO - speech.speech.speak (22:12:35.317) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '提交申请']
+IO - speech.speech.speak (22:12:35.609) - MainThread (9592):
+Speaking [LangChangeCommand ('en'), '提交申请', LangChangeCommand ('cmn'), '按钮']
+IO - speech.speech.speak (22:12:41.245) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:12:41.273) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:12:41.470) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:12:41.660) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:12:41.724) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:12:41.827) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+INFO - watchdog.waitForFreezeRecovery (22:12:42.686) - watchdog (10720):
+Starting freeze recovery after 0.5001820000034058 seconds.
+DEBUGWARNING - watchdog.waitForFreezeRecovery (22:12:42.748) - watchdog (10720):
+Listing stacks for Python threads:
+Python stack for thread 11828 (watchdog.CancellableCallThread.execute(<WinFunctionType object at 0x000002609074E340>)):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "watchdog.pyc", line 393, in run
+  File "threading.pyc", line 660, in wait
+  File "threading.pyc", line 359, in wait
+
+Python stack for thread 10720 (watchdog):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "watchdog.pyc", line 168, in _watcher
+  File "watchdog.pyc", line 175, in waitForFreezeRecovery
+  File "logHandler.pyc", line 66, in getFormattedStacksForAllThreads
+
+Python stack for thread 2816 (winInputHook):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "winInputHook.pyc", line 123, in hookThreadFunc
+
+Python stack for thread 11728 (UIAHandler.UIAHandler.MTAThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "UIAHandler\__init__.pyc", line 576, in MTAThreadFunc
+  File "queue.pyc", line 199, in get
+  File "threading.pyc", line 359, in wait
+
+Python stack for thread 8216 (ThreadPoolExecutor-0_0):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "concurrent\futures\thread.pyc", line 90, in _worker
+
+Python stack for thread 8076 (synthDrivers._espeak.BgThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "synthDrivers\_espeak.pyc", line 208, in run
+  File "queue.pyc", line 199, in get
+  File "threading.pyc", line 359, in wait
+
+Python stack for thread 3628 (hwIo.ioThread.IoThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "hwIo\ioThread.pyc", line 265, in run
+
+Python stack for thread 4116 (Thread-2 (run_forever)):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "threading.pyc", line 995, in run
+  File "asyncio\base_events.pyc", line 684, in run_forever
+  File "asyncio\base_events.pyc", line 2023, in _run_once
+  File "asyncio\windows_events.pyc", line 446, in select
+  File "asyncio\windows_events.pyc", line 778, in _poll
+
+Python stack for thread 13140 (ScheduleThread):
+  File "threading.pyc", line 1015, in _bootstrap
+  File "threading.pyc", line 1044, in _bootstrap_inner
+  File "utils\schedule.pyc", line 88, in run
+
+Python stack for thread 9592 (MainThread):
+  File "nvda.pyw", line 310, in <module>
+  File "core.pyc", line 1089, in main
+  File "wx\core.pyc", line 2254, in MainLoop
+  File "wx\core.pyc", line 3425, in <lambda>
+  File "core.pyc", line 147, in doStartupDialogs
+  File "gui\message.pyc", line 137, in messageBox
+  File "gui\guiHelper.pyc", line 518, in wxCallOnMain
+  File "gui\guiHelper.pyc", line 512, in functionWrapper
+  File "gui\message.pyc", line 1331, in _messageBoxShim
+  File "gui\message.pyc", line 773, in ShowModal
+  File "gui\message.pyc", line 65, in funcWrapper
+  File "gui\message.pyc", line 98, in displayDialogAsModal
+  File "core.pyc", line 1029, in Notify
+  File "mouseHandler.pyc", line 282, in pumpAll
+  File "mouseHandler.pyc", line 221, in executeMouseMoveEvent
+  File "NVDAObjects\__init__.pyc", line 341, in objectFromPoint
+  File "NVDAObjects\__init__.pyc", line 269, in findBestAPIClass
+  File "NVDAObjects\__init__.pyc", line 268, in findBestAPIClass
+  File "NVDAObjects\IAccessible\__init__.pyc", line 541, in kwargsFromSuper
+  File "IAccessibleHandler\__init__.pyc", line 366, in accessibleObjectFromPoint
+  File "oleacc.pyc", line 332, in AccessibleObjectFromPoint
+
+INFO - watchdog.waitForFreezeRecovery (22:12:42.799) - watchdog (10720):
+Recovered from freeze after 0.6133015000013984 seconds.
+IO - speech.speech.speak (22:12:42.937) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:43.471) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:12:43.559) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:12:44.722) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - inputCore.InputManager.executeGesture (22:12:44.916) - winInputHook (2816):
+Input: kb(desktop):v
+IO - speech.speech.speak (22:12:44.946) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:12:45.131) - winInputHook (2816):
+Input: kb(desktop):b
+IO - inputCore.InputManager.executeGesture (22:12:45.306) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:12:45.427) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '好']
+IO - inputCore.InputManager.executeGesture (22:12:45.491) - winInputHook (2816):
+Input: kb(desktop):b
+IO - speech.speech.speak (22:12:45.603) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:12:45.749) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:12:45.854) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '了']
+IO - inputCore.InputManager.executeGesture (22:12:46.138) - winInputHook (2816):
+Input: kb(desktop):enter
+DEBUG - editableText.EditableText._hasCaretMoved (22:12:46.215) - MainThread (9592):
+Caret move detected using event. Elapsed 0.0313087 sec, retries 6
+IO - speech.speech.speak (22:12:46.278) - MainThread (9592):
+Speaking [LangChangeCommand ('zh_CN'), '\ufeff']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:12:46.279) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:13:07.840) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:13:07.842) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:13:10.078) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:13:10.079) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:13:20.096) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:13:20.099) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:13:21.383) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:13:21.384) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:14:01.555) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:14:01.557) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:14:04.740) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:14:04.741) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:14:10.010) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:14:10.014) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:14:12.680) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:14:12.681) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:14:40.255) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '系统时钟, 22:14, 2026/12/4']
+IO - speech.speech.speak (22:14:40.349) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '任务栏输入指示 - 中文(简体，中国)']
+IO - speech.speech.speak (22:14:40.497) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '输入法模式图标 - 当前状态：中文，半角，中文标点，简体\r\n输入方案：五笔，不检索生僻字库']
+IO - speech.speech.speak (22:14:40.727) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '扬声器: 静音']
+IO - speech.speech.speak (22:14:40.965) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'CMCC-GDJZ\nInternet 访问']
+IO - speech.speech.speak (22:14:41.129) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '94% 可用(已接通电源)']
+IO - speech.speech.speak (22:14:41.892) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'CMCC-GDJZ\nInternet 访问']
+IO - speech.speech.speak (22:14:41.995) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '扬声器: 静音']
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:14:42.481) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:14:42.635) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '任务栏', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:14:43.282) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '音量控制', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:14:43.306) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '音量', '滑块', '0', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:14:43.606) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '音量 0']
+IO - speech.speech.speak (22:14:44.243) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '16']
+IO - speech.speech.speak (22:14:44.380) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '音量 16']
+DEBUGWARNING - displayModel.DisplayModelTextInfo._get__storyFieldsAndRects (22:14:44.845) - MainThread (9592):
+AppModule does not have a binding handle
+DEBUGWARNING - displayModel.DisplayModelTextInfo._get__storyFieldsAndRects (22:14:44.875) - MainThread (9592):
+AppModule does not have a binding handle
+DEBUGWARNING - displayModel.DisplayModelTextInfo._get__storyFieldsAndRects (22:14:44.906) - MainThread (9592):
+AppModule does not have a binding handle
+IO - speech.speech.speak (22:14:55.440) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:14:55.664) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:15:00.064) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '任务栏', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:00.276) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:00.283) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:00.289) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '按钮', LangChangeCommand ('en'), '提交申请']
+IO - speech.speech.speak (22:15:02.444) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '127.0.0.1:8765/apply.html']
+IO - speech.speech.speak (22:15:04.265) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '127.0.0.1:8765/apply.html']
+IO - speech.speech.speak (22:15:04.658) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '区域', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:04.689) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '工具栏', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:04.710) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '地址和搜索栏', '编辑框', '依次按 Tab 键和 Enter 键即可询问AI 模式。按向上键或向下键即可浏览自动补全建议。输入内容即可自动补全。。', 'Ctrl+', CharacterModeCommand(True), 'L', CharacterModeCommand(False), CancellableSpeech (still valid), '127.0.0.1:8765/apply.html 已选择']
+IO - inputCore.InputManager.executeGesture (22:15:05.833) - winInputHook (2816):
+Input: kb(desktop):tab
+IO - speech.speech.speak (22:15:05.896) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'AI 模式按钮，按 Enter 键即可询问AI 模 未选择']
+IO - speech.speech.speak (22:15:09.280) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:09.285) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '按钮', LangChangeCommand ('en'), '提交申请']
+IO - inputCore.InputManager.executeGesture (22:15:11.801) - winInputHook (2816):
+Input: kb(desktop):tab
+IO - speech.speech.speak (22:15:11.886) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:15:11.891) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:15:11.895) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业名称 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:16.261) - winInputHook (2816):
+Input: kb(desktop):control+space
+IO - inputCore.InputManager.executeGesture (22:15:17.603) - winInputHook (2816):
+Input: kb(desktop):control+space
+IO - inputCore.InputManager.executeGesture (22:15:18.268) - winInputHook (2816):
+Input: kb(desktop):f
+IO - speech.speech.speak (22:15:18.327) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:18.352) - winInputHook (2816):
+Input: kb(desktop):i
+IO - inputCore.InputManager.executeGesture (22:15:19.046) - winInputHook (2816):
+Input: kb(desktop):w
+IO - inputCore.InputManager.executeGesture (22:15:19.132) - winInputHook (2816):
+Input: kb(desktop):g
+IO - inputCore.InputManager.executeGesture (22:15:20.987) - winInputHook (2816):
+Input: kb(desktop):2
+IO - speech.speech.speak (22:15:21.024) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '示例']
+IO - inputCore.InputManager.executeGesture (22:15:21.485) - winInputHook (2816):
+Input: kb(desktop):t
+IO - speech.speech.speak (22:15:21.521) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:21.598) - winInputHook (2816):
+Input: kb(desktop):u
+IO - inputCore.InputManager.executeGesture (22:15:22.498) - winInputHook (2816):
+Input: kb(desktop):r
+IO - inputCore.InputManager.executeGesture (22:15:22.782) - winInputHook (2816):
+Input: kb(desktop):f
+IO - speech.speech.speak (22:15:22.828) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '科技']
+IO - inputCore.InputManager.executeGesture (22:15:24.342) - winInputHook (2816):
+Input: kb(desktop):e
+IO - speech.speech.speak (22:15:24.422) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:24.529) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:15:24.587) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '有']
+IO - inputCore.InputManager.executeGesture (22:15:25.121) - winInputHook (2816):
+Input: kb(desktop):b
+IO - speech.speech.speak (22:15:25.162) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:25.414) - winInputHook (2816):
+Input: kb(desktop):v
+IO - inputCore.InputManager.executeGesture (22:15:26.281) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:15:26.333) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '限']
+IO - inputCore.InputManager.executeGesture (22:15:26.770) - winInputHook (2816):
+Input: kb(desktop):w
+IO - speech.speech.speak (22:15:26.815) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:27.028) - winInputHook (2816):
+Input: kb(desktop):c
+IO - inputCore.InputManager.executeGesture (22:15:27.198) - winInputHook (2816):
+Input: kb(desktop):n
+IO - inputCore.InputManager.executeGesture (22:15:27.392) - winInputHook (2816):
+Input: kb(desktop):g
+IO - speech.speech.speak (22:15:27.425) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '公司']
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:15:29.886) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:15:29.891) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '请输入联系人姓名', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:15:31.795) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '用于接收审核通知']
+IO - speech.speech.speak (22:15:31.886) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:15:32.109) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:15:32.404) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:15:32.591) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:15:33.277) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:33.675) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:33.733) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff\n']
+IO - speech.speech.speak (22:15:34.263) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:15:34.500) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:15:35.341) - MainThread (9592):
+accRole failed: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:15:35.632) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:35.641) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:35.645) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:35.649) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:15:35.657) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:15:35.663) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '请输入联系人姓名', '编辑框', CancellableSpeech (still valid), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:36.850) - winInputHook (2816):
+Input: kb(desktop):g
+IO - speech.speech.speak (22:15:36.903) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:37.015) - winInputHook (2816):
+Input: kb(desktop):g
+IO - inputCore.InputManager.executeGesture (22:15:37.154) - winInputHook (2816):
+Input: kb(desktop):g
+IO - inputCore.InputManager.executeGesture (22:15:37.986) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:15:38.017) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '王']
+IO - inputCore.InputManager.executeGesture (22:15:38.477) - winInputHook (2816):
+Input: kb(desktop):i
+IO - speech.speech.speak (22:15:38.528) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:38.605) - winInputHook (2816):
+Input: kb(desktop):h
+IO - inputCore.InputManager.executeGesture (22:15:38.701) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:15:38.746) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '小']
+IO - inputCore.InputManager.executeGesture (22:15:39.364) - winInputHook (2816):
+Input: kb(desktop):j
+IO - speech.speech.speak (22:15:39.401) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:15:39.541) - winInputHook (2816):
+Input: kb(desktop):e
+IO - inputCore.InputManager.executeGesture (22:15:40.149) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:15:40.217) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '明']
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:15:42.306) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:15:42.312) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '联系手机号 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:15:43.769) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '期望入驻时间']
+IO - speech.speech.speak (22:15:43.981) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:15:44.158) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:15:45.013) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:15:45.161) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:15:45.693) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:46.066) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:46.126) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff\n']
+IO - speech.speech.speak (22:15:47.071) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:15:48.625) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:15:50.108) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '菜单', '子菜单', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:52.003) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:15:52.575) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:15:53.189) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:15:53.602) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:53.609) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:53.612) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:15:53.614) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:15:53.619) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:15:53.623) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '联系手机号 *', '编辑框', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:15:53.645) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - inputCore.InputManager.executeGesture (22:15:54.590) - winInputHook (2816):
+Input: kb(desktop):1
+DEBUGWARNING - languageHandler.getLanguageDescription (22:15:54.627) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:15:54.628) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '1', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:54.888) - winInputHook (2816):
+Input: kb(desktop):3
+IO - speech.speech.speak (22:15:54.908) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '3', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:55.481) - winInputHook (2816):
+Input: kb(desktop):8
+IO - speech.speech.speak (22:15:55.499) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '8', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:56.056) - winInputHook (2816):
+Input: kb(desktop):1
+IO - speech.speech.speak (22:15:56.074) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '1', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:56.342) - winInputHook (2816):
+Input: kb(desktop):2
+IO - speech.speech.speak (22:15:56.384) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '2', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:56.795) - winInputHook (2816):
+Input: kb(desktop):3
+IO - speech.speech.speak (22:15:56.838) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '3', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:57.254) - winInputHook (2816):
+Input: kb(desktop):4
+IO - speech.speech.speak (22:15:57.270) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '4', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:57.682) - winInputHook (2816):
+Input: kb(desktop):5
+IO - speech.speech.speak (22:15:57.700) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '5', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:58.046) - winInputHook (2816):
+Input: kb(desktop):6
+IO - speech.speech.speak (22:15:58.060) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '6', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:58.509) - winInputHook (2816):
+Input: kb(desktop):7
+IO - speech.speech.speak (22:15:58.559) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '7', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:15:58.878) - winInputHook (2816):
+Input: kb(desktop):8
+IO - speech.speech.speak (22:15:58.909) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), '8', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - speech.speech.speak (22:16:01.799) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:16:02.154) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:02.308) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:02.415) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:16:03.023) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:03.109) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:16:05.443) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:07.088) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:16:07.689) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:08.478) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:08.769) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:09.422) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:09.437) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:09.442) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:09.445) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:09.471) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '联系手机号 *', '编辑框', CancellableSpeech (still valid), LangChangeCommand ('en'), '13812345678']
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:16:10.123) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:16:10.128) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '电子邮箱', '编辑框', CancellableSpeech (still valid), '空白']
+IO - inputCore.InputManager.executeGesture (22:16:12.085) - winInputHook (2816):
+Input: kb(desktop):control+space
+IO - inputCore.InputManager.executeGesture (22:16:12.730) - winInputHook (2816):
+Input: kb(desktop):d
+DEBUGWARNING - languageHandler.getLanguageDescription (22:16:12.756) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:16:12.756) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'd', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:13.516) - winInputHook (2816):
+Input: kb(desktop):e
+IO - speech.speech.speak (22:16:13.523) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:13.910) - winInputHook (2816):
+Input: kb(desktop):m
+IO - speech.speech.speak (22:16:13.948) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'm', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:14.214) - winInputHook (2816):
+Input: kb(desktop):o
+IO - speech.speech.speak (22:16:14.250) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:16.162) - winInputHook (2816):
+Input: kb(desktop):shift+2
+IO - speech.speech.speakTypedCharacters (22:16:16.178) - MainThread (9592):
+typed word: demo
+IO - speech.speech.speak (22:16:16.178) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'at', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:16:16.990) - winInputHook (2816):
+Input: kb(desktop):e
+IO - speech.speech.speak (22:16:16.999) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:17.283) - winInputHook (2816):
+Input: kb(desktop):x
+IO - speech.speech.speak (22:16:17.292) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'x', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:20.030) - winInputHook (2816):
+Input: kb(desktop):s
+IO - speech.speech.speak (22:16:20.069) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 's', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:24.262) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:16:24.277) - MainThread (9592):
+Caret move detected using bookmarks. Elapsed 0.00393391 sec, retries 2
+IO - speech.speech.speak (22:16:24.278) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 's', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:24.728) - winInputHook (2816):
+Input: kb(desktop):c
+IO - speech.speech.speak (22:16:24.767) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'c', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:25.059) - winInputHook (2816):
+Input: kb(desktop):e
+IO - speech.speech.speak (22:16:25.096) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:26.496) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:16:26.510) - MainThread (9592):
+Caret move detected using bookmarks. Elapsed 0.00202799 sec, retries 1
+IO - speech.speech.speak (22:16:26.511) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - speech.speech.speak (22:16:28.121) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:28.159) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:16:28.744) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:28.927) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:16:30.291) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:32.116) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:33.653) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:33.662) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:33.666) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:33.669) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:33.677) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '电子邮箱', '编辑框', CancellableSpeech (still valid), LangChangeCommand ('en'), 'demo@exc']
+IO - speech.speech.speak (22:16:33.699) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - inputCore.InputManager.executeGesture (22:16:35.283) - winInputHook (2816):
+Input: kb(desktop):backspace
+DEBUG - editableText.EditableText._hasCaretMoved (22:16:35.295) - MainThread (9592):
+Caret move detected using bookmarks. Elapsed 0.00425029 sec, retries 2
+DEBUGWARNING - languageHandler.getLanguageDescription (22:16:35.296) - MainThread (9592):
+Unable to provide a description for the following language: cmn
+IO - speech.speech.speak (22:16:35.297) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'c', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:36.433) - winInputHook (2816):
+Input: kb(desktop):a
+IO - speech.speech.speak (22:16:36.442) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'a', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:36.628) - winInputHook (2816):
+Input: kb(desktop):m
+IO - speech.speech.speak (22:16:36.653) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'm', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:37.494) - winInputHook (2816):
+Input: kb(desktop):p
+IO - speech.speech.speak (22:16:37.503) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'p', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:37.949) - winInputHook (2816):
+Input: kb(desktop):l
+IO - speech.speech.speak (22:16:37.971) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'l', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:38.200) - winInputHook (2816):
+Input: kb(desktop):e
+IO - speech.speech.speak (22:16:38.228) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:40.606) - winInputHook (2816):
+Input: kb(desktop):.
+IO - speech.speech.speakTypedCharacters (22:16:40.625) - MainThread (9592):
+typed word: ample
+IO - speech.speech.speak (22:16:40.625) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'dot', EndUtteranceCommand()]
+IO - inputCore.InputManager.executeGesture (22:16:42.218) - winInputHook (2816):
+Input: kb(desktop):c
+IO - speech.speech.speak (22:16:42.227) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'c', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:42.301) - winInputHook (2816):
+Input: kb(desktop):o
+IO - speech.speech.speak (22:16:42.328) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (22:16:42.945) - winInputHook (2816):
+Input: kb(desktop):m
+IO - speech.speech.speak (22:16:42.972) - MainThread (9592):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('cmn'), 'm', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - speech.speech.speak (22:16:46.613) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:46.935) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:47.013) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:16:48.365) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:48.441) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:16:50.664) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:50.845) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:51.739) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:51.746) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:51.748) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:51.751) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:51.760) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '电子邮箱', '编辑框', CancellableSpeech (still valid), LangChangeCommand ('en'), 'demo@example.com']
+IO - speech.speech.speak (22:16:53.105) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:16:53.793) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:16:54.620) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:54.737) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:16:58.529) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:16:58.670) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:16:59.372) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:59.380) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:59.384) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:59.387) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:16:59.396) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '电子邮箱', '编辑框', CancellableSpeech (still valid), LangChangeCommand ('en'), 'demo@example.com']
+IO - speech.speech.speak (22:17:01.008) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '列表', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:01.013) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '请选择', '，5 之 1 项', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:02.410) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空间需求 *', '组合框', '开放工位', '已折叠', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:05.539) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '期望入驻时间', '日期编辑区', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:05.542) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '年 期望入驻时间', '旋钮', '0', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:09.560) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '显示日期选择器 期望入驻时间', '菜单按钮', '子菜单']
+IO - speech.speech.speak (22:17:09.924) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', '表格', '可点击', '共 6 行 7 列', LangChangeCommand ('en'), '一', '二', '三', '四', '五', '六', '日', LangChangeCommand ('cmn'), '1 行', '1 列', '未选择', LangChangeCommand ('en'), '30', LangChangeCommand ('cmn'), '2 列', '未选择', LangChangeCommand ('en'), '1', LangChangeCommand ('cmn'), '3 列', '未选择', LangChangeCommand ('en'), '2', LangChangeCommand ('cmn'), '4 列', '未选择', LangChangeCommand ('en'), '3', LangChangeCommand ('cmn'), '5 列', '已选择', '当前日期', LangChangeCommand ('en'), '4', LangChangeCommand ('cmn'), '6 列', '未选择', LangChangeCommand ('en'), '5', LangChangeCommand ('cmn'), '7 列', '未选择', LangChangeCommand ('en'), '6', LangChangeCommand ('cmn'), '2 行', '1 列', '未选择', LangChangeCommand ('en'), '7', LangChangeCommand ('cmn'), '2 列', '未选择', LangChangeCommand ('en'), '8', LangChangeCommand ('cmn'), '3 列', '未选择', LangChangeCommand ('en'), '9', LangChangeCommand ('cmn'), '4 列', '未选择', LangChangeCommand ('en'), '10', LangChangeCommand ('cmn'), '5 列', '未选择', LangChangeCommand ('en'), '11', LangChangeCommand ('cmn'), '6 列', '未选择', LangChangeCommand ('en'), '12', LangChangeCommand ('cmn'), '7 列', '未选择', LangChangeCommand ('en'), '13', LangChangeCommand ('cmn'), '3 行', '1 列', '未选择', LangChangeCommand ('en'), '14', LangChangeCommand ('cmn'), '2 列', '未选择', LangChangeCommand ('en'), '15', LangChangeCommand ('cmn'), '3 列', '未选择', LangChangeCommand ('en'), '16', LangChangeCommand ('cmn'), '4 列', '未选择', LangChangeCommand ('en'), '17', LangChangeCommand ('cmn'), '5 列', '未选择', LangChangeCommand ('en'), '18', LangChangeCommand ('cmn'), '6 列', '未选择', LangChangeCommand ('en'), '19', LangChangeCommand ('cmn'), '7 列', '未选择', LangChangeCommand ('en'), '20', LangChangeCommand ('cmn'), '4 行', '1 列', '未选择', LangChangeCommand ('en'), '21', LangChangeCommand ('cmn'), '2 列', '未选择', LangChangeCommand ('en'), '22', LangChangeCommand ('cmn'), '3 列', '未选择', LangChangeCommand ('en'), '23', LangChangeCommand ('cmn'), '4 列', '未选择', LangChangeCommand ('en'), '24', LangChangeCommand ('cmn'), '5 列', '未选择', LangChangeCommand ('en'), '25', LangChangeCommand ('cmn'), '6 列', '未选择', LangChangeCommand ('en'), '26', LangChangeCommand ('cmn'), '7 列', '未选择', LangChangeCommand ('en'), '27', LangChangeCommand ('cmn'), '5 行', '1 列', '未选择', LangChangeCommand ('en'), '28', LangChangeCommand ('cmn'), '2 列', '未选择', LangChangeCommand ('en'), '29', LangChangeCommand ('cmn'), '3 列', '未选择', LangChangeCommand ('en'), '30', LangChangeCommand ('cmn'), '4 列', '未选择', LangChangeCommand ('en'), '31', LangChangeCommand ('cmn'), '5 列', '未选择', LangChangeCommand ('en'), '1', LangChangeCommand ('cmn'), '6 列', '未选择', LangChangeCommand ('en'), '2', LangChangeCommand ('cmn'), '7 列', '未选择', LangChangeCommand ('en'), '3', LangChangeCommand ('cmn'), '6 行', '1 列', '未选择', LangChangeCommand ('en'), '4', LangChangeCommand ('cmn'), '2 列', '未选择', LangChangeCommand ('en'), '5', LangChangeCommand ('cmn'), '3 列', '未选择', LangChangeCommand ('en'), '6', LangChangeCommand ('cmn'), '4 列', '未选择', LangChangeCommand ('en'), '7', LangChangeCommand ('cmn'), '5 列', '未选择', LangChangeCommand ('en'), '8', LangChangeCommand ('cmn'), '6 列', '未选择', LangChangeCommand ('en'), '9', LangChangeCommand ('cmn'), '7 列', '未选择', LangChangeCommand ('en'), '10', LangChangeCommand ('cmn'), '清除', '按钮', '今天']
+DEBUG - NVDAObjects.IAccessible.IAccessible.getSelectedItemsCount (22:17:09.992) - MainThread (9592):
+Cannot fetch selected items count using accSelection, 
+IO - speech.speech.speak (22:17:09.993) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '2026年12月4日星期五', '1 行', '5 列', '当前日期', CancellableSpeech (still valid)]
+DEBUG - NVDAObjects.IAccessible.IAccessible.getSelectedItemsCount (22:17:12.297) - MainThread (9592):
+Cannot fetch selected items count using accSelection, 
+IO - speech.speech.speak (22:17:12.297) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '2026年12月20日星期日', '3 行', '7 列', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IAccessibleRole (22:17:12.405) - MainThread (9592):
+accRole failed: (-2147467259, '未指定的错误', (None, None, None, 0, None))
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IA2States (22:17:12.407) - MainThread (9592):
+could not get IAccessible2 states
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 2247, in _get_IA2States
+_ctypes.COMError: (-2147467259, '未指定的错误', (None, None, None, 0, None))
+DEBUGWARNING - NVDAObjects.IAccessible.IAccessible._get_IA2Attributes (22:17:12.409) - MainThread (9592):
+IAccessibleObject.attributes COMError (-2147467259, '未指定的错误', (None, None, None, 0, None))
+IO - speech.speech.speak (22:17:12.441) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '显示日期选择器 期望入驻时间', '菜单按钮', '子菜单']
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:17:14.217) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:17:14.223) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业简介、资源需求等', '编辑框', '多行', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:17:15.560) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:17:16.511) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:16.582) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:17:22.402) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '菜单', '子菜单', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:22.929) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '复制', '，4 之 2 项', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:23.543) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '￼ 已选择']
+IO - speech.speech.speak (22:17:23.991) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:17:24.079) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:17:24.609) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:24.616) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '窗口', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:24.620) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:24.623) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getLineOffsets (22:17:24.627) - MainThread (9592):
+IAccessibleText::textAtOffset failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 429, in _getLineOffsets
+  File "comtypes\_memberspec.pyc", line 617, in __call__
+_ctypes.COMError: (-2147024809, '参数错误。', (None, None, None, 0, None))
+IO - speech.speech.speak (22:17:24.631) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业简介、资源需求等', '编辑框', '多行', CancellableSpeech (still valid), '空白']
+IO - speech.speech.speak (22:17:25.460) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '粘贴(P) Ctrl+V']
+IO - speech.speech.speak (22:17:25.509) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome', '区域', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:25.526) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '粘贴(P) Ctrl+V', CharacterModeCommand(True), 'p', CharacterModeCommand(False), '，13 之 6 项', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:25.843) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '粘贴为纯文本 Ctrl+Shift+V']
+IO - speech.speech.speak (22:17:25.855) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '粘贴为纯文本 Ctrl+Shift+V', '，13 之 7 项', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:26.610) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间', '文档', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:26.613) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '表单区 路标', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:26.622) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '企业简介、资源需求等', '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('en'), '希望了解开放工位详情']
+IO - speech.speech.speak (22:17:27.640) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '提交申请']
+IO - speech.speech.speak (22:17:27.709) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '提交申请']
+IO - speech.speech.speak (22:17:28.157) - MainThread (9592):
+Speaking [LangChangeCommand ('en'), '提交申请', LangChangeCommand ('cmn'), '按钮']
+IO - speech.speech.speak (22:17:29.975) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '运行中的应用程序']
+IO - speech.speech.speak (22:17:30.079) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:17:30.213) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'NVDA application (no UIAccess) - 1 个运行窗口']
+IO - speech.speech.speak (22:17:30.334) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy - 1 个运行窗口']
+IO - speech.speech.speak (22:17:31.062) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', CancellableSpeech (still valid)]
+IO - speech.speech.speak (22:17:31.203) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'WorkBuddy', '文档', CancellableSpeech (still valid), '￼ 已选择']
+IO - speech.speech.speak (22:17:33.286) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), '中文(简体)（不支持）', LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:17:33.287) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - inputCore.InputManager.executeGesture (22:17:34.404) - winInputHook (2816):
+Input: kb(desktop):v
+IO - speech.speech.speak (22:17:34.449) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:17:34.676) - winInputHook (2816):
+Input: kb(desktop):b
+IO - inputCore.InputManager.executeGesture (22:17:34.789) - winInputHook (2816):
+Input: kb(desktop):space
+IO - speech.speech.speak (22:17:34.908) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '好']
+IO - inputCore.InputManager.executeGesture (22:17:35.024) - winInputHook (2816):
+Input: kb(desktop):b
+IO - speech.speech.speak (22:17:35.053) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '空白']
+IO - inputCore.InputManager.executeGesture (22:17:35.099) - winInputHook (2816):
+Input: kb(desktop):space
+IO - inputCore.InputManager.executeGesture (22:17:35.351) - winInputHook (2816):
+Input: kb(desktop):enter
+IO - speech.speech.speak (22:17:35.353) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '了']
+DEBUG - editableText.EditableText._hasCaretMoved (22:17:35.380) - MainThread (9592):
+Caret move detected using event. Elapsed 0 sec, retries 0
+DEBUGWARNING - NVDAObjects.IAccessible.IA2TextTextInfo._getStoryLength (22:17:35.471) - MainThread (9592):
+IAccessibleText::nCharacters failed
+Traceback (most recent call last):
+  File "NVDAObjects\IAccessible\__init__.pyc", line 359, in _getStoryLength
+  File "comtypes\_post_coinit\_cominterface_meta_patcher.pyc", line 20, in __getattr__
+_ctypes.COMError: (-2147467259, '未指定的错误', (None, None, None, 0, None))
+IO - speech.speech.speak (22:17:35.472) - MainThread (9592):
+Speaking [LangChangeCommand ('zh_CN'), '好了']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:17:35.473) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:17:57.964) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:17:57.968) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+DEBUG - watchdog._waitUntilNormalCoreAliveTimeout (22:17:58.614) - watchdog (10720):
+Potential freeze, waiting up to 10 seconds.
+IO - speech.speech.speak (22:17:58.981) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '处理中标订单交付任务 本地电脑 更新于 2026/12/04 21:28:18']
+DEBUG - watchdog._waitUntilNormalCoreAliveTimeout (22:17:59.124) - watchdog (10720):
+Recovered from potential freeze after 1.0105589000013424 seconds.
+IO - speech.speech.speak (22:18:00.225) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:18:00.227) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:18:01.608) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理订单 #3234 会员平台无障碍检查交付', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:18:01.610) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:18:05.481) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:18:05.484) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:18:08.638) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), 'Google Chrome - 1 个运行窗口']
+IO - speech.speech.speak (22:18:10.030) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '入会申请 - 汇联空间 - Google Chrome']
+IO - speech.speech.speak (22:18:18.111) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '可点击', LangChangeCommand ('zh_CN'), '处理中标订单交付任务', LangChangeCommand ('cmn'), '更多', '按钮']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:18:18.116) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'
+IO - speech.speech.speak (22:18:19.838) - MainThread (9592):
+Speaking [LangChangeCommand ('cmn'), '编辑框', '多行', CancellableSpeech (still valid), LangChangeCommand ('zh_CN'), '\ufeff\n']
+DEBUGWARNING - synthDrivers.espeak.SynthDriver._normalizeLangCommand (22:18:19.840) - MainThread (9592):
+Unable to find an eSpeak language for 'zh-cn'

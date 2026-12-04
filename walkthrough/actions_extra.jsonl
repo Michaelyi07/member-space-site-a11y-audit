@@ -1,0 +1,88 @@
+{"ts": "2026-12-04T21:58:26.913", "action": "marker", "detail": "TEST real key Tab"}
+{"ts": "2026-12-04T21:58:26.955", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T21:59:45.436", "action": "focus_window", "detail": "NOT FOUND"}
+{"ts": "2026-12-04T22:00:41.162", "action": "marker", "detail": "PASS A start: fresh apply.html"}
+{"ts": "2026-12-04T22:00:52.516", "action": "marker", "detail": "PASS A start: fresh apply.html"}
+{"ts": "2026-12-04T22:00:52.548", "action": "key", "detail": "f6"}
+{"ts": "2026-12-04T22:00:53.749", "action": "marker", "detail": "Tab 序列进入表单"}
+{"ts": "2026-12-04T22:00:53.847", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:00:54.978", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:00:56.110", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:00:57.242", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:00:58.374", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:00:59.505", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:00.606", "action": "marker", "detail": "焦点应到 企业名称#company"}
+{"ts": "2026-12-04T22:01:01.809", "action": "marker", "detail": "Tab 到联系人(无label关联)"}
+{"ts": "2026-12-04T22:01:01.842", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:03.945", "action": "marker", "detail": "Tab 到手机号(留空=缺必填)"}
+{"ts": "2026-12-04T22:01:03.976", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:05.078", "action": "marker", "detail": "Tab 到邮箱"}
+{"ts": "2026-12-04T22:01:05.109", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:07.212", "action": "marker", "detail": "Tab 到空间需求 select"}
+{"ts": "2026-12-04T22:01:07.243", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:08.375", "action": "key", "detail": "down"}
+{"ts": "2026-12-04T22:01:09.476", "action": "marker", "detail": "Tab 到期望入驻时间"}
+{"ts": "2026-12-04T22:01:09.508", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:10.610", "action": "marker", "detail": "Tab 到补充说明(无label关联)"}
+{"ts": "2026-12-04T22:01:10.642", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:12.743", "action": "marker", "detail": "Tab 到提交按钮"}
+{"ts": "2026-12-04T22:01:12.775", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:01:13.977", "action": "marker", "detail": "按 Enter 提交(手机号缺失=错误态)"}
+{"ts": "2026-12-04T22:01:14.008", "action": "key", "detail": "enter"}
+{"ts": "2026-12-04T22:01:16.510", "action": "marker", "detail": "PASS A end"}
+{"ts": "2026-12-04T22:02:27.349", "action": "marker", "detail": "PASS A v2 start"}
+{"ts": "2026-12-04T22:02:27.381", "action": "key", "detail": "f6"}
+{"ts": "2026-12-04T22:02:28.582", "action": "marker", "detail": "Tab 序列进入表单"}
+{"ts": "2026-12-04T22:02:28.613", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:29.745", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:30.877", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:32.009", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:33.142", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:34.274", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:35.375", "action": "marker", "detail": "焦点应到 企业名称#company"}
+{"ts": "2026-12-04T22:02:36.576", "action": "marker", "detail": "Tab 到联系人(无label关联)"}
+{"ts": "2026-12-04T22:02:36.607", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:38.712", "action": "marker", "detail": "Tab 到手机号(留空=缺必填)"}
+{"ts": "2026-12-04T22:02:38.758", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:39.889", "action": "marker", "detail": "Tab 到邮箱"}
+{"ts": "2026-12-04T22:02:39.921", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:42.023", "action": "marker", "detail": "Tab 到空间需求 select"}
+{"ts": "2026-12-04T22:02:42.054", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:43.195", "action": "key", "detail": "down"}
+{"ts": "2026-12-04T22:02:44.296", "action": "marker", "detail": "Tab 到期望入驻时间"}
+{"ts": "2026-12-04T22:02:44.328", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:45.430", "action": "marker", "detail": "Tab 到补充说明(无label关联)"}
+{"ts": "2026-12-04T22:02:45.461", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:47.564", "action": "marker", "detail": "Tab 到提交按钮"}
+{"ts": "2026-12-04T22:02:47.595", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:02:48.796", "action": "marker", "detail": "按 Enter 提交(手机号缺失=错误态)"}
+{"ts": "2026-12-04T22:02:48.828", "action": "key", "detail": "enter"}
+{"ts": "2026-12-04T22:02:51.329", "action": "marker", "detail": "PASS A end"}
+{"ts": "2026-12-04T22:04:12.913", "action": "marker", "detail": "PASS A v3 start"}
+{"ts": "2026-12-04T22:04:12.945", "action": "key", "detail": "f6"}
+{"ts": "2026-12-04T22:04:14.146", "action": "marker", "detail": "Tab 序列进入表单"}
+{"ts": "2026-12-04T22:04:14.178", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:15.310", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:16.442", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:17.573", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:18.705", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:19.838", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:20.940", "action": "marker", "detail": "焦点应到 企业名称#company"}
+{"ts": "2026-12-04T22:04:22.141", "action": "marker", "detail": "Tab 到联系人(无label关联)"}
+{"ts": "2026-12-04T22:04:22.172", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:24.274", "action": "marker", "detail": "Tab 到手机号(留空=缺必填)"}
+{"ts": "2026-12-04T22:04:24.306", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:25.407", "action": "marker", "detail": "Tab 到邮箱"}
+{"ts": "2026-12-04T22:04:25.438", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:27.556", "action": "marker", "detail": "Tab 到空间需求 select"}
+{"ts": "2026-12-04T22:04:27.612", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:28.746", "action": "key", "detail": "down"}
+{"ts": "2026-12-04T22:04:29.855", "action": "marker", "detail": "Tab 到期望入驻时间"}
+{"ts": "2026-12-04T22:04:29.960", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:31.074", "action": "marker", "detail": "Tab 到补充说明(无label关联)"}
+{"ts": "2026-12-04T22:04:31.105", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:33.207", "action": "marker", "detail": "Tab 到提交按钮"}
+{"ts": "2026-12-04T22:04:33.238", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:04:34.441", "action": "marker", "detail": "按 Enter 提交(手机号缺失=错误态)"}
+{"ts": "2026-12-04T22:04:34.472", "action": "key", "detail": "enter"}
+{"ts": "2026-12-04T22:04:36.973", "action": "marker", "detail": "PASS A end"}

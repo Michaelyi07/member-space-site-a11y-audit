@@ -1,0 +1,19 @@
+=== Manual rows evidence ===
+command: node tools/manual_rows.mjs
+environment: Node v22.23.4, Google Chrome 158.0.8127.107 (playwright channel=chrome, headless), Windows 10 22H2
+server base: http://127.0.0.1:54787
+generated_at: 2026-12-04T14:21:34.476Z
+
+[R1] membership.html 会员方案对比表: 表头行使用 <td> 而非 <th>，无 scope 属性
+{"thCount":0,"tdCount":24,"firstRowCells":["TD:","TD:基础会员","TD:标准会员","TD:战略会员"]}
+
+[R2] apply.html 语言声明与内容语言不一致: <html lang="en"> 但页面标题/正文为中文
+{"htmlLang":"en","sampleText":"入会申请","titleLang":"入会申请 - 汇联空间"}
+
+[R3] 「资源对接」下拉子菜单仅由 CSS :hover 打开，键盘焦点无法触发
+{"trigger":"资源对接","submenuItems":["技术合作","投融资对接"],"cssRule":"main.css: .main-nav .has-menu:hover .dropdown { display:block } (仅 :hover 触发, 无 :focus-within)","defaultDisplay":"none"}
+
+[R4] resources.html: 首次 Tab 焦点先落到 tabindex="1" 的「返回首页」链接，先于主导航
+{"tag":"A","text":"返回首页","tabIndex":1}
+
+[done]

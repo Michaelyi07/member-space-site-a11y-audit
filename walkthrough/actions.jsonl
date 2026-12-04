@@ -1,0 +1,55 @@
+{"ts":"2026-12-04T13:56:00.251Z","pass":"test","action":"marker","detail":"TEST single Tab"}
+{"ts":"2026-12-04T13:56:00.254Z","pass":"test","action":"press","detail":"Tab"}
+{"ts":"2026-12-04T13:56:44.588Z","pass":"test2","action":"marker","detail":"TEST single Tab"}
+{"ts":"2026-12-04T13:56:44.589Z","pass":"test2","action":"press","detail":"Tab"}
+{"ts": "2026-12-04T22:07:57.590", "action": "focus_window", "detail": "ok=True fg=入会申请 - 汇联空间 - Google Chrome"}
+{"ts": "2026-12-04T22:07:58.715", "action": "marker", "detail": "PASS A v4 start"}
+{"ts": "2026-12-04T22:07:58.746", "action": "key", "detail": "f6"}
+{"ts": "2026-12-04T22:07:59.947", "action": "marker", "detail": "Tab 序列进入表单"}
+{"ts": "2026-12-04T22:07:59.979", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:01.111", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:02.243", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:03.376", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:04.508", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:05.657", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:06.758", "action": "marker", "detail": "焦点应到 企业名称#company"}
+{"ts": "2026-12-04T22:08:07.959", "action": "marker", "detail": "Tab 到联系人(无label关联)"}
+{"ts": "2026-12-04T22:08:07.991", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:10.092", "action": "marker", "detail": "Tab 到手机号(留空=缺必填)"}
+{"ts": "2026-12-04T22:08:10.124", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:11.225", "action": "marker", "detail": "Tab 到邮箱"}
+{"ts": "2026-12-04T22:08:11.257", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:13.359", "action": "marker", "detail": "Tab 到空间需求 select"}
+{"ts": "2026-12-04T22:08:13.392", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:14.524", "action": "key", "detail": "down"}
+{"ts": "2026-12-04T22:08:15.659", "action": "marker", "detail": "Tab 到期望入驻时间"}
+{"ts": "2026-12-04T22:08:53.897", "action": "marker", "detail": "PASS A v5 start"}
+{"ts": "2026-12-04T22:08:53.933", "action": "key", "detail": "f6"}
+{"ts": "2026-12-04T22:08:55.134", "action": "marker", "detail": "Tab 序列进入表单"}
+{"ts": "2026-12-04T22:08:55.166", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:56.298", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:57.430", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:58.592", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:08:59.735", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:00.866", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:01.968", "action": "marker", "detail": "焦点应到 企业名称#company"}
+{"ts": "2026-12-04T22:09:03.170", "action": "marker", "detail": "Tab 到联系人(无label关联)"}
+{"ts": "2026-12-04T22:09:03.201", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:05.303", "action": "marker", "detail": "Tab 到手机号(留空=缺必填)"}
+{"ts": "2026-12-04T22:09:05.334", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:06.438", "action": "marker", "detail": "Tab 到邮箱"}
+{"ts": "2026-12-04T22:09:06.478", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:08.613", "action": "marker", "detail": "Tab 到空间需求 select"}
+{"ts": "2026-12-04T22:09:08.644", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:09.776", "action": "key", "detail": "down"}
+{"ts": "2026-12-04T22:09:10.888", "action": "marker", "detail": "Tab 到期望入驻时间"}
+{"ts": "2026-12-04T22:09:10.926", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:12.027", "action": "marker", "detail": "Tab 到补充说明(无label关联)"}
+{"ts": "2026-12-04T22:09:12.058", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:14.160", "action": "marker", "detail": "Tab 到提交按钮"}
+{"ts": "2026-12-04T22:09:14.192", "action": "key", "detail": "tab"}
+{"ts": "2026-12-04T22:09:15.393", "action": "marker", "detail": "按 Enter 提交(手机号缺失=错误态)"}
+{"ts": "2026-12-04T22:09:15.424", "action": "key", "detail": "enter"}
+{"ts": "2026-12-04T22:09:17.926", "action": "marker", "detail": "PASS A end"}
+{"ts": "2026-12-04T22:11:30.205", "action": "marker", "detail": "PASS A manual start (boss keyboard)"}
+{"ts": "2026-12-04T22:14:24.350", "action": "marker", "detail": "PASS A manual done - error state confirmed, silence captured; PASS B instructions given"}

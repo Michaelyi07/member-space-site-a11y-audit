@@ -1,0 +1,10 @@
+{
+  "name": "official-site-a11y-audit-tools",
+  "private": true,
+  "description": "Audit tooling for the fictional official site accessibility audit (order S4-UAT-015 deliverable)",
+  "type": "module",
+  "dependencies": {
+    "axe-core": "^4.10.2",
+    "playwright-core": "^1.49.0"
+  }
+}

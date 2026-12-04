@@ -1,0 +1,35 @@
+[PASS] AC1 index.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:04
+[PASS] AC1 index.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 spaces.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:06
+[PASS] AC1 spaces.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 membership.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:08
+[PASS] AC1 membership.html: violations 结构完整 (3 条规则实例)
+[PASS] AC1 resources.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:09
+[PASS] AC1 resources.html: violations 结构完整 (7 条规则实例)
+[PASS] AC1 events.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:11
+[PASS] AC1 events.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 apply.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:12
+[PASS] AC1 apply.html: violations 结构完整 (3 条规则实例)
+[PASS] AC1 contact.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:14
+[PASS] AC1 contact.html: violations 结构完整 (5 条规则实例)
+[PASS] AC1 违规规则实例总数 = 33 (报告 §3 口径 33)
+[PASS] AC2 walkthrough/nvda-walkthrough.md 含两遍走查与环境版本
+[PASS] AC2 evidence/logs/nvda_full.log 播报条数 = 474 (>=300)
+[PASS] AC3 issues.md 问题条数 = 13 (I1..I13)
+[PASS] AC3 issues.md SC 编号引用 = 17 处 (>=13)
+[PASS] 点名文件存在: report.md
+[PASS] 点名文件存在: issues.md
+[PASS] 点名文件存在: README.md
+[PASS] 点名文件存在: walkthrough/nvda-walkthrough.md
+[PASS] 点名文件存在: evidence/logs/nvda_full.log
+[PASS] 点名文件存在: evidence/logs/manual_rows.txt
+[PASS] 点名文件存在: evidence/logs/contrast_check.txt
+[PASS] 点名文件存在: evidence/logs/verify_output.txt
+[PASS] 点名文件存在: scans/manual_checks.json
+[PASS] 点名文件存在: tools/scan_axe.mjs
+[PASS] 点名文件存在: tools/manual_rows.mjs
+[PASS] 点名文件存在: tools/contrast_check.py
+[PASS] 点名文件存在: tools/verify_deliverable.mjs
+[PASS] 点名文件存在: tools/serve.mjs
+
+ALL CHECKS PASSED
