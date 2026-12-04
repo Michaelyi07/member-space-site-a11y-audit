@@ -1,8 +1,8 @@
 === Manual rows evidence ===
 command: node tools/manual_rows.mjs
 environment: Node v22.23.4, Google Chrome 158.0.8127.107 (playwright channel=chrome, headless), Windows 10 22H2
-server base: http://127.0.0.1:54787
-generated_at: 2026-12-04T14:21:34.476Z
+server base: local ephemeral static server serving site/ (page paths relative)
+generated_at: 2026-12-04T14:41:29.955Z
 
 [R1] membership.html 会员方案对比表: 表头行使用 <td> 而非 <th>，无 scope 属性
 {"thCount":0,"tdCount":24,"firstRowCells":["TD:","TD:基础会员","TD:标准会员","TD:战略会员"]}

@@ -25,7 +25,7 @@ const base = `http://127.0.0.1:${server.address().port}`;
 console.log('=== Manual rows evidence ===');
 console.log(`command: node tools/manual_rows.mjs`);
 console.log(`environment: Node ${process.version}, Google Chrome 158.0.8127.107 (playwright channel=chrome, headless), Windows 10 22H2`);
-console.log(`server base: ${base}`);
+console.log(`server base: local ephemeral static server serving site/ (page paths relative)`);
 console.log(`generated_at: ${new Date().toISOString()}`);
 
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
