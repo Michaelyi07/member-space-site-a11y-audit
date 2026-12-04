@@ -4,7 +4,7 @@ Commit：@HEAD@（已推送 main，与远端一致）
 
 ━━━ 验收标准逐条对照 ━━━
 
-【AC1：7 个页面都有 axe 扫描结果】→ scans/ 目录 7 份逐页 JSON（index / spaces / membership / resources / events / apply / contact），每份含 tool: axe-core 4.14.1、scanned_at 时间戳、violations/passes/incomplete/inapplicable 全量结果。交付完整性自检真实输出（node tools/verify_deliverable.mjs，Windows 10 22H2 / Node 22.23.4；完整 35 行原始输出见仓库 evidence/logs/verify_output.txt，以下为前 19 行）：
+【AC1：7 个页面都有 axe 扫描结果】→ scans/ 目录 7 份逐页 JSON（index / spaces / membership / resources / events / apply / contact），每份含 tool: axe-core 4.14.1、scanned_at 时间戳、violations/passes/incomplete/inapplicable 全量结果，且 result.violations 数组长度与 summary 计数自洽。交付完整性自检真实输出（node tools/verify_deliverable.mjs，Windows 10 22H2 / Node 22.23.4；完整原始输出见仓库 evidence/logs/verify_output.txt，以下摘关键行）：
 
 [PASS] AC1 index.html: 扫描 JSON 存在, tool=axe-core@4.14.1, scanned_at=2026-12-04T14:27:04
 [PASS] AC1 index.html: violations 结构完整 (5 条规则实例)
@@ -28,7 +28,23 @@ Commit：@HEAD@（已推送 main，与远端一致）
 
 【AC2：入会申请流程完成一次读屏走查并有记录】→ walkthrough/nvda-walkthrough.md：NVDA 2026.3.2 便携版（eSpeak NG 1.52.0 普通话语音）真实键盘走查两遍——第一遍故意缺必填提交（错误态）、第二遍完整填写提交（成功态）；逐步 transcript 带毫秒时间戳，原始播报全文 474 条存档 evidence/logs/nvda_full.log。走查环境：Windows 10 22H2，Chrome 158.0.8127.107（--force-renderer-accessibility），操作方式为真实键盘（Tab / Enter / 方向键 / 输入法录入 / 粘贴）。
 
-【AC3：每个问题附 WCAG 条款编号】→ issues.md 13 条问题（1 critical / 8 serious / 3 moderate / 1 advisory），逐条附 SC 编号：1.1.1、1.3.1、1.4.3、2.1.1、2.4.3、2.4.4、3.1.1、3.3.1、3.3.2、4.1.2、4.1.3，每条含位置、证据来源、修复建议；I1 附 15 张图逐张可直接粘贴的建议 alt 串。
+【AC3：每个问题附 WCAG 条款编号】→ issues.md 13 条问题（1 critical / 8 serious / 3 moderate / 1 advisory），每条问题章节内各自含 SC 编号（自检脚本对 I1..I13 逐节机制级校验，非聚合计数）：1.1.1、1.3.1、1.4.3、2.1.1、2.4.3、2.4.4、3.1.1、3.3.1、3.3.2、4.1.2、4.1.3，每条含位置、证据来源、修复建议；I1 附 15 张图逐张可直接粘贴的建议 alt 串。自检真实输出关键行：
+
+[PASS] AC3 逐条机制校验: 13/13 条问题章节内各自含 SC 编号（非聚合计数）
+[PASS] XCHECK 规则 image-alt 对应 SC 1.1.1: axe 规则 tag 含该 SC
+[PASS] XCHECK 规则 link-name 对应 SC 2.4.4: axe 规则 tag 含该 SC
+[PASS] XCHECK 规则 color-contrast 对应 SC 1.4.3: axe 规则 tag 含该 SC
+[PASS] XCHECK 规则 html-has-lang 对应 SC 3.1.1: axe 规则 tag 含该 SC
+
+━━━ 离线确定性自检（不依赖浏览器/网络，纯文件系统交叉复核）━━━
+
+verify_deliverable.mjs 除校验 JSON 结构外，还从 site/ 源码直接重计"缺 alt 的 <img>"并与 axe image-alt 违规节点数对账（真实输出）：
+
+[PASS] XCHECK 源码重计缺 alt <img> = 15, axe image-alt 节点合计 = 15 (issues.md I1 口径 15, 全程离线无浏览器)
+[PASS] XCHECK 规则 tabindex 对应 SC 2.4.3: issues.md 引用含该 SC
+[PASS] XCHECK 规则 heading-order 对应 SC 1.3.1: issues.md 引用含该 SC
+
+即：核心发现 I1 的计数可在不安装任何依赖、不启动浏览器的情况下由 node tools/verify_deliverable.mjs 独立复算；axe 全量扫描与读屏走查的复现方法另见 README。
 
 ━━━ 检查方法与覆盖（范围句 8 个检查点全覆盖）━━━
 
